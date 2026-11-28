@@ -2,6 +2,9 @@
 
 对《底经》（希伯来-摩斯解码系统）的完整计算审计。全部结论可复跑，判据预注册于 `03_报告/PREREGISTRATION.md`。
 
+> **English edition**: see `INDEX_EN.md` / `REPORT_EN.md` and the `*_EN.md` files in `03_报告/`.
+> 英文版入口：`INDEX_EN.md` / `REPORT_EN.md`，报告目录内各文档均有 `_EN` 英文版。
+
 ## 运行要求
 
 - Python 3.9+，依赖 numpy / scipy / torch / scikit-learn / matplotlib
