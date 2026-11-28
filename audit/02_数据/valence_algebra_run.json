@@ -1,0 +1,169 @@
+{
+ "n_exhibits": 516,
+ "spec": "VALENCE_ALGEBRA_SPEC.md",
+ "V4_layer_losses": {
+  "L_pi_seat": 0.3354343458094903,
+  "L_pi_factor": 0.7283452418327154,
+  "conflict_rule": "seat_overrides",
+  "margin": 0.39291089602322515
+ },
+ "V5_conflict_debt": {
+  "seat_dual_debts": {
+   "1": 1.0,
+   "3": 1.0,
+   "5": 1.0,
+   "8": 1.0,
+   "10": 1.0,
+   "13": 1.0
+  },
+  "factor_dual_debts": {
+   "19": 1.0,
+   "6": 1.0
+  },
+  "total_debt": 233.0,
+  "mean_debt": 0.45155038759689925,
+  "note": "V5：TV 距 ∈[0,1]，与对齐边际同量纲；19 的债 = 最大冲突"
+ },
+ "V6_alignments": {
+  "耶稣": 0.31824739443850725,
+  "弥赛亚": 0.31824739443850725,
+  "基督因子": 0.12002193601308186,
+  "大卫": 0.3800984316466721,
+  "摩西": 0.3050777691851252,
+  "托拉": 0.08990636458498097,
+  "以色列": 0.07231259392474952,
+  "雅巍": 0.336252517511824,
+  "神Elohim": 0.26869197925977734,
+  "真理": 0.43715184483018965,
+  "天国": 0.28889064337021325,
+  "起初": 0.35392355561263733,
+  "真耶利米": 0.13015602862028278,
+  "新约": 0.13015602862028278,
+  "巴比伦": 0.27711327537761565,
+  "假基督": 0.27711327537761565,
+  "假耶利米": 0.27711327537761565,
+  "血海": 0.24412604559680898,
+  "铁水": 0.15179559820310234,
+  "永火": 0.3184174271603347
+ },
+ "V7_determinacy": {
+  "top": [
+   "真理",
+   0.43715184483018965
+  ],
+  "second": [
+   "大卫",
+   0.3800984316466721
+  ],
+  "margin": 0.05705341318351753,
+  "bootstrap_margin_ci95": [
+   0.0024694020757583396,
+   0.10509868175177088
+  ],
+  "systematic_budget": 0.4814420681063123,
+  "systematic_parts": {
+   "canonical_vs_meet_bound": 0.029891680509413068,
+   "conflict_debt_mean": 0.45155038759689925
+  },
+  "determinate": false,
+  "verdict": "UNDETERMINED（边际未超 抽样CI+系统预算）"
+ },
+ "V8_pointing_map": {
+  "n_attractors": 10,
+  "clusters": [
+   {
+    "cluster": 0,
+    "size": 5,
+    "nearest_entity": "铁水",
+    "self_reference_cos": 0.9999999999986073,
+    "orbit_drift": 0.0,
+    "is_christ": false
+   },
+   {
+    "cluster": 1,
+    "size": 7,
+    "nearest_entity": "基督因子",
+    "self_reference_cos": 0.9999999999987349,
+    "orbit_drift": 0.0,
+    "is_christ": true
+   },
+   {
+    "cluster": 2,
+    "size": 7,
+    "nearest_entity": "大卫",
+    "self_reference_cos": 0.9999999999987506,
+    "orbit_drift": 0.0,
+    "is_christ": false
+   },
+   {
+    "cluster": 3,
+    "size": 5,
+    "nearest_entity": "真理",
+    "self_reference_cos": 0.9999999999988571,
+    "orbit_drift": 0.0,
+    "is_christ": false
+   },
+   {
+    "cluster": 4,
+    "size": 1,
+    "nearest_entity": "摩西",
+    "self_reference_cos": 0.9999999999986071,
+    "orbit_drift": 0.0,
+    "is_christ": false
+   },
+   {
+    "cluster": 5,
+    "size": 3,
+    "nearest_entity": "雅巍",
+    "self_reference_cos": 0.9999999999985392,
+    "orbit_drift": 0.0,
+    "is_christ": false
+   },
+   {
+    "cluster": 6,
+    "size": 5,
+    "nearest_entity": "血海",
+    "self_reference_cos": 0.9999999999986848,
+    "orbit_drift": 0.0,
+    "is_christ": false
+   },
+   {
+    "cluster": 7,
+    "size": 4,
+    "nearest_entity": "永火",
+    "self_reference_cos": 0.999999999998367,
+    "orbit_drift": 0.0,
+    "is_christ": false
+   },
+   {
+    "cluster": 8,
+    "size": 1,
+    "nearest_entity": "耶稣",
+    "self_reference_cos": 0.9999999999982542,
+    "orbit_drift": 0.0,
+    "is_christ": true
+   },
+   {
+    "cluster": 9,
+    "size": 2,
+    "nearest_entity": "天国",
+    "self_reference_cos": 0.9999999999986071,
+    "orbit_drift": 0.0,
+    "is_christ": false
+   }
+  ],
+  "n_trajectories": 40,
+  "note": "V8：不动点若存在只能被环绕（律3）；轨道漂移>0 即未被占据"
+ },
+ "V9_family": {
+  "canonical_vs_meet_bound": 0.029891680509413068,
+  "canonical_vs_product_bound": 0.014450279185146192,
+  "note": "V9：不可平均；分歧度即数据（结论对合成规则的敏感度）"
+ },
+ "coverage": {
+  "glossed_numbers_1_2000": 1649,
+  "range": 2000,
+  "coverage": 0.8245,
+  "note": "律2：无 gloss 处输出'未判定'，不硬造"
+ }
+}

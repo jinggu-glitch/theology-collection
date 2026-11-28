@@ -1,0 +1,8838 @@
+[
+ {
+  "key": "בראשית",
+  "hebrew": "בְּרֵאשִׁית",
+  "G": 913,
+  "m14": 3,
+  "m7": 3,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   11,
+   83
+  ],
+  "line": 20,
+  "src": "chain"
+ },
+ {
+  "key": "ברא",
+  "hebrew": "בָּרָא",
+  "G": 203,
+  "m14": 7,
+  "m7": 0,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   7,
+   29
+  ],
+  "line": 22,
+  "src": "chain"
+ },
+ {
+  "key": "תהו",
+  "hebrew": "תֹהוּ",
+  "G": 411,
+  "m14": 5,
+  "m7": 5,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   3,
+   137
+  ],
+  "line": 42,
+  "src": "chain"
+ },
+ {
+  "key": "בהו",
+  "hebrew": "בֹהוּ",
+  "G": 13,
+  "m14": 13,
+  "m7": 6,
+  "dr": 4,
+  "prime": true,
+  "factors": [
+   13
+  ],
+  "line": 43,
+  "src": "chain"
+ },
+ {
+  "key": "יהי",
+  "hebrew": "יְהִי",
+  "G": 25,
+  "m14": 11,
+  "m7": 4,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   5,
+   5
+  ],
+  "line": 61,
+  "src": "chain"
+ },
+ {
+  "key": "אור",
+  "hebrew": "אוֹר",
+  "G": 207,
+  "m14": 11,
+  "m7": 4,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   3,
+   3,
+   23
+  ],
+  "line": 62,
+  "src": "chain"
+ },
+ {
+  "key": "וייצר",
+  "hebrew": "וַיִּיצֶר",
+  "G": 316,
+  "m14": 8,
+  "m7": 1,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   79
+  ],
+  "line": 84,
+  "src": "chain"
+ },
+ {
+  "key": "אתהאדם",
+  "hebrew": "אֶת־הָאָדָם",
+  "G": 451,
+  "m14": 3,
+  "m7": 3,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   11,
+   41
+  ],
+  "line": 86,
+  "src": "chain"
+ },
+ {
+  "key": "מןהאדמה",
+  "hebrew": "מִן־הָאֲדָמָה",
+  "G": 145,
+  "m14": 5,
+  "m7": 5,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   5,
+   29
+  ],
+  "line": 90,
+  "src": "chain"
+ },
+ {
+  "key": "ויאמר קין אלהבל",
+  "hebrew": "וַיֹּאמֶר קַיִן אֶל־הֶבֶל",
+  "G": 454,
+  "m14": 6,
+  "m7": 6,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   227
+  ],
+  "line": 178,
+  "src": "chain"
+ },
+ {
+  "key": "צהר",
+  "hebrew": "צֹהַר",
+  "G": 295,
+  "m14": 1,
+  "m7": 1,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   5,
+   59
+  ],
+  "line": 202,
+  "src": "chain"
+ },
+ {
+  "key": "תעשה",
+  "hebrew": "תַּעֲשֶׂה",
+  "G": 775,
+  "m14": 5,
+  "m7": 5,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   5,
+   5,
+   31
+  ],
+  "line": 204,
+  "src": "chain"
+ },
+ {
+  "key": "ונעשהלנו שם",
+  "hebrew": "וְנַעֲשֶׂה־לָּנוּ שֵׁם",
+  "G": 852,
+  "m14": 12,
+  "m7": 5,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   71
+  ],
+  "line": 226,
+  "src": "chain"
+ },
+ {
+  "key": "תנור עשן",
+  "hebrew": "תַנּוּר עָשָׁן",
+  "G": 1076,
+  "m14": 12,
+  "m7": 5,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   269
+  ],
+  "line": 248,
+  "src": "chain"
+ },
+ {
+  "key": "לפיד אש",
+  "hebrew": "לַפִּיד אֵשׁ",
+  "G": 425,
+  "m14": 5,
+  "m7": 5,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   5,
+   5,
+   17
+  ],
+  "line": 249,
+  "src": "chain"
+ },
+ {
+  "key": "אל",
+  "hebrew": "אֵל",
+  "G": 31,
+  "m14": 3,
+  "m7": 3,
+  "dr": 4,
+  "prime": true,
+  "factors": [
+   31
+  ],
+  "line": 294,
+  "src": "gloss"
+ },
+ {
+  "key": "שדי",
+  "hebrew": "שַׁדַּי",
+  "G": 314,
+  "m14": 6,
+  "m7": 6,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   157
+  ],
+  "line": 296,
+  "src": "gloss"
+ },
+ {
+  "key": "אברם",
+  "hebrew": "אַבְרָם",
+  "G": 243,
+  "m14": 5,
+  "m7": 5,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "line": 319,
+  "src": "gloss"
+ },
+ {
+  "key": "אברהם",
+  "hebrew": "אַבְרָהָם",
+  "G": 248,
+  "m14": 10,
+  "m7": 3,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   31
+  ],
+  "line": 321,
+  "src": "gloss"
+ },
+ {
+  "key": "והנה",
+  "hebrew": "וְהִנֵּה",
+  "G": 61,
+  "m14": 5,
+  "m7": 5,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   61
+  ],
+  "line": 429,
+  "src": "gloss",
+  "stated": 61,
+  "computed": 66
+ },
+ {
+  "key": "איל",
+  "hebrew": "אַיִל",
+  "G": 41,
+  "m14": 13,
+  "m7": 6,
+  "dr": 5,
+  "prime": true,
+  "factors": [
+   41
+  ],
+  "line": 431,
+  "src": "gloss"
+ },
+ {
+  "key": "ערלה",
+  "hebrew": "עָרְלָה",
+  "G": 305,
+  "m14": 11,
+  "m7": 4,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   5,
+   61
+  ],
+  "line": 546,
+  "src": "chain"
+ },
+ {
+  "key": "רבקה",
+  "hebrew": "רִבְקָה",
+  "G": 307,
+  "m14": 13,
+  "m7": 6,
+  "dr": 1,
+  "prime": true,
+  "factors": [
+   307
+  ],
+  "line": 665,
+  "src": "chain"
+ },
+ {
+  "key": "ויתרצצו",
+  "hebrew": "וַיִּתְרֹצֲצוּ",
+  "G": 802,
+  "m14": 4,
+  "m7": 4,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   401
+  ],
+  "line": 693,
+  "src": "chain"
+ },
+ {
+  "key": "הבנים",
+  "hebrew": "הַבָּנִים",
+  "G": 107,
+  "m14": 9,
+  "m7": 2,
+  "dr": 8,
+  "prime": true,
+  "factors": [
+   107
+  ],
+  "line": 695,
+  "src": "chain"
+ },
+ {
+  "key": "בקרבה",
+  "hebrew": "בְּקִרְבָּהּ",
+  "G": 309,
+  "m14": 1,
+  "m7": 1,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   103
+  ],
+  "line": 697,
+  "src": "chain"
+ },
+ {
+  "key": "אדם",
+  "hebrew": "אָדֹם",
+  "G": 45,
+  "m14": 3,
+  "m7": 3,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   3,
+   3,
+   5
+  ],
+  "line": 716,
+  "src": "chain"
+ },
+ {
+  "key": "כתנת",
+  "hebrew": "כְּתֹנֶת",
+  "G": 870,
+  "m14": 2,
+  "m7": 2,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   5,
+   29
+  ],
+  "line": 808,
+  "src": "chain"
+ },
+ {
+  "key": "פסים",
+  "hebrew": "פַּסִּים",
+  "G": 190,
+  "m14": 8,
+  "m7": 1,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   19
+  ],
+  "line": 810,
+  "src": "chain"
+ },
+ {
+  "key": "שילה",
+  "hebrew": "שִׁילֹה",
+  "G": 345,
+  "m14": 9,
+  "m7": 2,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   5,
+   23
+  ],
+  "line": 941,
+  "src": "chain"
+ },
+ {
+  "key": "שמות",
+  "hebrew": "שְׁמוֹת",
+  "G": 746,
+  "m14": 4,
+  "m7": 4,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   373
+  ],
+  "line": 1004,
+  "src": "chain"
+ },
+ {
+  "key": "טוב",
+  "hebrew": "טוֹב",
+  "G": 17,
+  "m14": 3,
+  "m7": 3,
+  "dr": 8,
+  "prime": true,
+  "factors": [
+   17
+  ],
+  "line": 1181,
+  "src": "chain"
+ },
+ {
+  "key": "תבת",
+  "hebrew": "תֵּבַת",
+  "G": 802,
+  "m14": 4,
+  "m7": 4,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   401
+  ],
+  "line": 1213,
+  "src": "chain"
+ },
+ {
+  "key": "אחר",
+  "hebrew": "אַחַר",
+  "G": 209,
+  "m14": 13,
+  "m7": 6,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   11,
+   19
+  ],
+  "line": 1293,
+  "src": "chain"
+ },
+ {
+  "key": "המדבר",
+  "hebrew": "הַמִּדְבָּר",
+  "G": 251,
+  "m14": 13,
+  "m7": 6,
+  "dr": 8,
+  "prime": true,
+  "factors": [
+   251
+  ],
+  "line": 1295,
+  "src": "chain"
+ },
+ {
+  "key": "הסנה",
+  "hebrew": "הַסְּנֶה",
+  "G": 120,
+  "m14": 8,
+  "m7": 1,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   3,
+   5
+  ],
+  "line": 1328,
+  "src": "chain"
+ },
+ {
+  "key": "נעל",
+  "hebrew": "נַעַל",
+  "G": 100,
+  "m14": 2,
+  "m7": 2,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   5,
+   5
+  ],
+  "line": 1349,
+  "src": "chain"
+ },
+ {
+  "key": "אהיה",
+  "hebrew": "אֶהְיֶה",
+  "G": 21,
+  "m14": 7,
+  "m7": 0,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   7
+  ],
+  "line": 1381,
+  "src": "chain"
+ },
+ {
+  "key": "מטה",
+  "hebrew": "מַטֶּה",
+  "G": 54,
+  "m14": 12,
+  "m7": 5,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   3,
+   3
+  ],
+  "line": 1483,
+  "src": "chain"
+ },
+ {
+  "key": "כבד",
+  "hebrew": "כְבַד",
+  "G": 26,
+  "m14": 12,
+  "m7": 5,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   13
+  ],
+  "line": 1553,
+  "src": "chain"
+ },
+ {
+  "key": "תבן",
+  "hebrew": "תֶּבֶן",
+  "G": 452,
+  "m14": 4,
+  "m7": 4,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   113
+  ],
+  "line": 1662,
+  "src": "chain"
+ },
+ {
+  "key": "לבנים",
+  "hebrew": "לְבֵנִים",
+  "G": 132,
+  "m14": 6,
+  "m7": 6,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   11
+  ],
+  "line": 1664,
+  "src": "chain"
+ },
+ {
+  "key": "נרפים",
+  "hebrew": "נִרְפִּים",
+  "G": 380,
+  "m14": 2,
+  "m7": 2,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   5,
+   19
+  ],
+  "line": 1693,
+  "src": "chain"
+ },
+ {
+  "key": "הצל",
+  "hebrew": "הַצֵּל",
+  "G": 125,
+  "m14": 13,
+  "m7": 6,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   5,
+   5,
+   5
+  ],
+  "line": 1728,
+  "src": "chain"
+ },
+ {
+  "key": "לא הצלת",
+  "hebrew": "לֹא הִצַּלְתָּ",
+  "G": 566,
+  "m14": 6,
+  "m7": 6,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   283
+  ],
+  "line": 1730,
+  "src": "chain"
+ },
+ {
+  "key": "ולקחתי",
+  "hebrew": "וְלָקַחְתִּי",
+  "G": 2234,
+  "m14": 8,
+  "m7": 1,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   1117
+  ],
+  "line": 1845,
+  "src": "sum"
+ },
+ {
+  "key": "מקצר",
+  "hebrew": "מִקֹּצֶר",
+  "G": 430,
+  "m14": 10,
+  "m7": 3,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   43
+  ],
+  "line": 1868,
+  "src": "chain"
+ },
+ {
+  "key": "ערל שפתים",
+  "hebrew": "עֲרַל שְׂפָתָיִם",
+  "G": 1170,
+  "m14": 8,
+  "m7": 1,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   3,
+   5,
+   13
+  ],
+  "line": 1889,
+  "src": "chain"
+ },
+ {
+  "key": "נתתיך",
+  "hebrew": "נְתַתִּיךָ",
+  "G": 880,
+  "m14": 12,
+  "m7": 5,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   5,
+   11
+  ],
+  "line": 1949,
+  "src": "chain"
+ },
+ {
+  "key": "אקשה",
+  "hebrew": "אַקְשֶׁה",
+  "G": 406,
+  "m14": 0,
+  "m7": 0,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   7,
+   29
+  ],
+  "line": 1976,
+  "src": "chain"
+ },
+ {
+  "key": "ויבלע",
+  "hebrew": "וַיִּבְלַע",
+  "G": 118,
+  "m14": 6,
+  "m7": 6,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   59
+  ],
+  "line": 2003,
+  "src": "chain"
+ },
+ {
+  "key": "ויחזק",
+  "hebrew": "וַיֶּחֱזַק",
+  "G": 131,
+  "m14": 5,
+  "m7": 5,
+  "dr": 5,
+  "prime": true,
+  "factors": [
+   131
+  ],
+  "line": 2024,
+  "src": "chain"
+ },
+ {
+  "key": "ונהפכו",
+  "hebrew": "וְנֶהֶפְכוּ",
+  "G": 167,
+  "m14": 13,
+  "m7": 6,
+  "dr": 5,
+  "prime": true,
+  "factors": [
+   167
+  ],
+  "line": 2085,
+  "src": "chain"
+ },
+ {
+  "key": "עץ",
+  "hebrew": "עֵץ",
+  "G": 160,
+  "m14": 6,
+  "m7": 6,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   5
+  ],
+  "line": 2112,
+  "src": "chain"
+ },
+ {
+  "key": "צפרדע",
+  "hebrew": "צְפַרְדֵּעַ",
+  "G": 444,
+  "m14": 10,
+  "m7": 3,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   37
+  ],
+  "line": 2170,
+  "src": "chain"
+ },
+ {
+  "key": "העתירו",
+  "hebrew": "הַעְתִּירוּ",
+  "G": 691,
+  "m14": 5,
+  "m7": 5,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   691
+  ],
+  "line": 2187,
+  "src": "chain"
+ },
+ {
+  "key": "הרוחה",
+  "hebrew": "הָרְוָחָה",
+  "G": 224,
+  "m14": 0,
+  "m7": 0,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   7
+  ],
+  "line": 2206,
+  "src": "chain"
+ },
+ {
+  "key": "עפר",
+  "hebrew": "עָפָר",
+  "G": 350,
+  "m14": 0,
+  "m7": 0,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   5,
+   7
+  ],
+  "line": 2227,
+  "src": "chain"
+ },
+ {
+  "key": "אצבע",
+  "hebrew": "אֶצְבַּע",
+  "G": 163,
+  "m14": 9,
+  "m7": 2,
+  "dr": 1,
+  "prime": true,
+  "factors": [
+   163
+  ],
+  "line": 2252,
+  "src": "chain"
+ },
+ {
+  "key": "פדת",
+  "hebrew": "פְדֻת",
+  "G": 490,
+  "m14": 0,
+  "m7": 0,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   7,
+   7
+  ],
+  "line": 2271,
+  "src": "chain"
+ },
+ {
+  "key": "התל",
+  "hebrew": "הָתֵל",
+  "G": 435,
+  "m14": 1,
+  "m7": 1,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   5,
+   29
+  ],
+  "line": 2311,
+  "src": "chain"
+ },
+ {
+  "key": "הויה",
+  "hebrew": "הוֹיָה",
+  "G": 26,
+  "m14": 12,
+  "m7": 5,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   13
+  ],
+  "line": 2334,
+  "src": "chain"
+ },
+ {
+  "key": "פיח",
+  "hebrew": "פִּיחַ",
+  "G": 98,
+  "m14": 0,
+  "m7": 0,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   7,
+   7
+  ],
+  "line": 2355,
+  "src": "chain"
+ },
+ {
+  "key": "לעמד",
+  "hebrew": "לַעֲמֹד",
+  "G": 144,
+  "m14": 4,
+  "m7": 4,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   3,
+   3
+  ],
+  "line": 2376,
+  "src": "chain"
+ },
+ {
+  "key": "מגפתי",
+  "hebrew": "מַגֵּפֹתַי",
+  "G": 533,
+  "m14": 1,
+  "m7": 1,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   13,
+   41
+  ],
+  "line": 2395,
+  "src": "chain"
+ },
+ {
+  "key": "ארצה",
+  "hebrew": "אָרְצָה",
+  "G": 296,
+  "m14": 2,
+  "m7": 2,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   37
+  ],
+  "line": 2416,
+  "src": "chain"
+ },
+ {
+  "key": "רק",
+  "hebrew": "רַק",
+  "G": 300,
+  "m14": 6,
+  "m7": 6,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   5,
+   5
+  ],
+  "line": 2439,
+  "src": "chain"
+ },
+ {
+  "key": "תספר",
+  "hebrew": "תְּסַפֵּר",
+  "G": 740,
+  "m14": 12,
+  "m7": 5,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   5,
+   37
+  ],
+  "line": 2459,
+  "src": "chain"
+ },
+ {
+  "key": "ארבה",
+  "hebrew": "אַרְבֶּה",
+  "G": 208,
+  "m14": 12,
+  "m7": 5,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   13
+  ],
+  "line": 2482,
+  "src": "chain"
+ },
+ {
+  "key": "קדים",
+  "hebrew": "קָדִים",
+  "G": 154,
+  "m14": 0,
+  "m7": 0,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   7,
+   11
+  ],
+  "line": 2501,
+  "src": "chain"
+ },
+ {
+  "key": "אך",
+  "hebrew": "אַךְ",
+  "G": 21,
+  "m14": 7,
+  "m7": 0,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   7
+  ],
+  "line": 2524,
+  "src": "chain"
+ },
+ {
+  "key": "בכור",
+  "hebrew": "בְּכוֹר",
+  "G": 228,
+  "m14": 4,
+  "m7": 4,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   19
+  ],
+  "line": 2614,
+  "src": "chain"
+ },
+ {
+  "key": "לשנו",
+  "hebrew": "לְשֹׁנוֹ",
+  "G": 386,
+  "m14": 8,
+  "m7": 1,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   193
+  ],
+  "line": 2637,
+  "src": "chain"
+ },
+ {
+  "key": "מזוזה",
+  "hebrew": "מְזוּזָה",
+  "G": 65,
+  "m14": 9,
+  "m7": 2,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   5,
+   13
+  ],
+  "line": 2716,
+  "src": "chain"
+ },
+ {
+  "key": "משקוף",
+  "hebrew": "מַשְׁקוֹף",
+  "G": 526,
+  "m14": 8,
+  "m7": 1,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   263
+  ],
+  "line": 2718,
+  "src": "chain"
+ },
+ {
+  "key": "בחצי",
+  "hebrew": "בַּחֲצִי",
+  "G": 110,
+  "m14": 12,
+  "m7": 5,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   11
+  ],
+  "line": 2814,
+  "src": "chain"
+ },
+ {
+  "key": "הלילה",
+  "hebrew": "הַלַּיְלָה",
+  "G": 70,
+  "m14": 0,
+  "m7": 0,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   7
+  ],
+  "line": 2816,
+  "src": "chain"
+ },
+ {
+  "key": "וינצלו",
+  "hebrew": "וַיְנַצְּלוּ",
+  "G": 192,
+  "m14": 10,
+  "m7": 3,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   3
+  ],
+  "line": 2856,
+  "src": "chain"
+ },
+ {
+  "key": "צבאות",
+  "hebrew": "צִבְאוֹת",
+  "G": 499,
+  "m14": 9,
+  "m7": 2,
+  "dr": 4,
+  "prime": true,
+  "factors": [
+   499
+  ],
+  "line": 2894,
+  "src": "chain"
+ },
+ {
+  "key": "עצם",
+  "hebrew": "עֶצֶם",
+  "G": 200,
+  "m14": 4,
+  "m7": 4,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   5,
+   5
+  ],
+  "line": 2913,
+  "src": "chain"
+ },
+ {
+  "key": "לא תשברו",
+  "hebrew": "לֹא תִשְׁבְּרוּ",
+  "G": 739,
+  "m14": 11,
+  "m7": 4,
+  "dr": 1,
+  "prime": true,
+  "factors": [
+   739
+  ],
+  "line": 2915,
+  "src": "chain"
+ },
+ {
+  "key": "זכרון",
+  "hebrew": "זִכָּרוֹן",
+  "G": 283,
+  "m14": 3,
+  "m7": 3,
+  "dr": 4,
+  "prime": true,
+  "factors": [
+   283
+  ],
+  "line": 3005,
+  "src": "chain"
+ },
+ {
+  "key": "עמוד",
+  "hebrew": "עַמּוּד",
+  "G": 120,
+  "m14": 8,
+  "m7": 1,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   3,
+   5
+  ],
+  "line": 3078,
+  "src": "chain"
+ },
+ {
+  "key": "בעל צפן",
+  "hebrew": "בַּעַל צְפֹן",
+  "G": 302,
+  "m14": 8,
+  "m7": 1,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   151
+  ],
+  "line": 3130,
+  "src": "chain"
+ },
+ {
+  "key": "נסע",
+  "hebrew": "נֹסֵעַ",
+  "G": 180,
+  "m14": 12,
+  "m7": 5,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   3,
+   5
+  ],
+  "line": 3151,
+  "src": "chain"
+ },
+ {
+  "key": "ישועה",
+  "hebrew": "יְשׁוּעָה",
+  "G": 391,
+  "m14": 13,
+  "m7": 6,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   17,
+   23
+  ],
+  "line": 3172,
+  "src": "chain"
+ },
+ {
+  "key": "ובקעהו",
+  "hebrew": "וּבְקָעֵהוּ",
+  "G": 189,
+  "m14": 7,
+  "m7": 0,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   3,
+   3,
+   3,
+   7
+  ],
+  "line": 3193,
+  "src": "chain"
+ },
+ {
+  "key": "ויאר",
+  "hebrew": "וַיָּאֶר",
+  "G": 217,
+  "m14": 7,
+  "m7": 0,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   7,
+   31
+  ],
+  "line": 3214,
+  "src": "chain"
+ },
+ {
+  "key": "רוח קדים",
+  "hebrew": "רוּחַ קָדִים",
+  "G": 368,
+  "m14": 4,
+  "m7": 4,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   23
+  ],
+  "line": 3233,
+  "src": "chain"
+ },
+ {
+  "key": "חומה",
+  "hebrew": "חוֹמָה",
+  "G": 59,
+  "m14": 3,
+  "m7": 3,
+  "dr": 5,
+  "prime": true,
+  "factors": [
+   59
+  ],
+  "line": 3254,
+  "src": "chain"
+ },
+ {
+  "key": "אפן",
+  "hebrew": "אֹפַן",
+  "G": 131,
+  "m14": 5,
+  "m7": 5,
+  "dr": 5,
+  "prime": true,
+  "factors": [
+   131
+  ],
+  "line": 3275,
+  "src": "chain"
+ },
+ {
+  "key": "וינער",
+  "hebrew": "וַיְנַעֵר",
+  "G": 336,
+  "m14": 0,
+  "m7": 0,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   3,
+   7
+  ],
+  "line": 3294,
+  "src": "chain"
+ },
+ {
+  "key": "שפה",
+  "hebrew": "שָׂפָה",
+  "G": 385,
+  "m14": 7,
+  "m7": 0,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   5,
+   7,
+   11
+  ],
+  "line": 3317,
+  "src": "chain"
+ },
+ {
+  "key": "מת",
+  "hebrew": "מֵת",
+  "G": 440,
+  "m14": 6,
+  "m7": 6,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   5,
+   11
+  ],
+  "line": 3319,
+  "src": "chain"
+ },
+ {
+  "key": "ויהילי",
+  "hebrew": "וַיְהִי־לִי",
+  "G": 71,
+  "m14": 1,
+  "m7": 1,
+  "dr": 8,
+  "prime": true,
+  "factors": [
+   71
+  ],
+  "line": 3391,
+  "src": "chain"
+ },
+ {
+  "key": "איש מלחמה",
+  "hebrew": "אִישׁ מִלְחָמָה",
+  "G": 434,
+  "m14": 0,
+  "m7": 0,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   7,
+   31
+  ],
+  "line": 3412,
+  "src": "chain"
+ },
+ {
+  "key": "אפיך",
+  "hebrew": "אַפֶּיךָ",
+  "G": 111,
+  "m14": 13,
+  "m7": 6,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   37
+  ],
+  "line": 3433,
+  "src": "chain"
+ },
+ {
+  "key": "מיכמכה",
+  "hebrew": "מִי־כָמֹכָה",
+  "G": 135,
+  "m14": 9,
+  "m7": 2,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   3,
+   3,
+   3,
+   5
+  ],
+  "line": 3452,
+  "src": "chain"
+ },
+ {
+  "key": "גאלת",
+  "hebrew": "גָּאָלְתָּ",
+  "G": 434,
+  "m14": 0,
+  "m7": 0,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   7,
+   31
+  ],
+  "line": 3471,
+  "src": "chain"
+ },
+ {
+  "key": "מן",
+  "hebrew": "מָן",
+  "G": 90,
+  "m14": 6,
+  "m7": 6,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   3,
+   5
+  ],
+  "line": 3489,
+  "src": "chain"
+ },
+ {
+  "key": "מן הוא",
+  "hebrew": "מָן הוּא",
+  "G": 102,
+  "m14": 4,
+  "m7": 4,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   17
+  ],
+  "line": 3506,
+  "src": "chain"
+ },
+ {
+  "key": "ידו",
+  "hebrew": "יָדוֹ",
+  "G": 20,
+  "m14": 6,
+  "m7": 6,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   5
+  ],
+  "line": 3548,
+  "src": "chain"
+ },
+ {
+  "key": "נסי",
+  "hebrew": "נִסִּי",
+  "G": 120,
+  "m14": 8,
+  "m7": 1,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   3,
+   5
+  ],
+  "line": 3567,
+  "src": "chain"
+ },
+ {
+  "key": "יתרו",
+  "hebrew": "יִתְרוֹ",
+  "G": 616,
+  "m14": 0,
+  "m7": 0,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   7,
+   11
+  ],
+  "line": 3587,
+  "src": "chain"
+ },
+ {
+  "key": "ידעתי",
+  "hebrew": "יָדַעְתִּי",
+  "G": 494,
+  "m14": 4,
+  "m7": 4,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   13,
+   19
+  ],
+  "line": 3606,
+  "src": "chain"
+ },
+ {
+  "key": "אנשי חיל",
+  "hebrew": "אַנְשֵׁי חַיִל",
+  "G": 359,
+  "m14": 9,
+  "m7": 2,
+  "dr": 8,
+  "prime": true,
+  "factors": [
+   359
+  ],
+  "line": 3631,
+  "src": "chain"
+ },
+ {
+  "key": "יראי אלהים",
+  "hebrew": "יִרְאֵי אֱלֹהִים",
+  "G": 307,
+  "m14": 13,
+  "m7": 6,
+  "dr": 1,
+  "prime": true,
+  "factors": [
+   307
+  ],
+  "line": 3633,
+  "src": "chain"
+ },
+ {
+  "key": "אנשי אמת",
+  "hebrew": "אַנְשֵׁי אֱמֶת",
+  "G": 752,
+  "m14": 10,
+  "m7": 3,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   47
+  ],
+  "line": 3635,
+  "src": "chain"
+ },
+ {
+  "key": "שנאי בצע",
+  "hebrew": "שֹׂנְאֵי בָצַע",
+  "G": 523,
+  "m14": 5,
+  "m7": 5,
+  "dr": 1,
+  "prime": true,
+  "factors": [
+   523
+  ],
+  "line": 3637,
+  "src": "chain"
+ },
+ {
+  "key": "נשרים",
+  "hebrew": "נְשָׁרִים",
+  "G": 600,
+  "m14": 12,
+  "m7": 5,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   3,
+   5,
+   5
+  ],
+  "line": 3714,
+  "src": "chain"
+ },
+ {
+  "key": "ממלכת",
+  "hebrew": "מַמְלֶכֶת",
+  "G": 530,
+  "m14": 12,
+  "m7": 5,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   53
+  ],
+  "line": 3752,
+  "src": "chain"
+ },
+ {
+  "key": "כהנים",
+  "hebrew": "כֹּהֲנִים",
+  "G": 125,
+  "m14": 13,
+  "m7": 6,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   5,
+   5,
+   5
+  ],
+  "line": 3754,
+  "src": "chain"
+ },
+ {
+  "key": "וגוי קדוש",
+  "hebrew": "וְגוֹי קָדוֹשׁ",
+  "G": 429,
+  "m14": 9,
+  "m7": 2,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   3,
+   11,
+   13
+  ],
+  "line": 3756,
+  "src": "chain"
+ },
+ {
+  "key": "קלת",
+  "hebrew": "קֹלֹת",
+  "G": 530,
+  "m14": 12,
+  "m7": 5,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   53
+  ],
+  "line": 3779,
+  "src": "chain"
+ },
+ {
+  "key": "ברקים",
+  "hebrew": "בְּרָקִים",
+  "G": 352,
+  "m14": 2,
+  "m7": 2,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   11
+  ],
+  "line": 3781,
+  "src": "chain"
+ },
+ {
+  "key": "וירד",
+  "hebrew": "וַיֵּרֶד",
+  "G": 220,
+  "m14": 10,
+  "m7": 3,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   5,
+   11
+  ],
+  "line": 3802,
+  "src": "chain"
+ },
+ {
+  "key": "הדברים",
+  "hebrew": "הַדְּבָרִים",
+  "G": 261,
+  "m14": 9,
+  "m7": 2,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   3,
+   3,
+   29
+  ],
+  "line": 3858,
+  "src": "chain"
+ },
+ {
+  "key": "אנכי",
+  "hebrew": "אָנֹכִי",
+  "G": 81,
+  "m14": 11,
+  "m7": 4,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "line": 3875,
+  "src": "chain"
+ },
+ {
+  "key": "יהוה אלהיך",
+  "hebrew": "יְהוָה אֱלֹהֶיךָ",
+  "G": 92,
+  "m14": 8,
+  "m7": 1,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   23
+  ],
+  "line": 3877,
+  "src": "chain"
+ },
+ {
+  "key": "עלפני",
+  "hebrew": "עַל־פָּנָי",
+  "G": 270,
+  "m14": 4,
+  "m7": 4,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   3,
+   3,
+   5
+  ],
+  "line": 3898,
+  "src": "chain"
+ },
+ {
+  "key": "אל קנא",
+  "hebrew": "אֵל קַנָּא",
+  "G": 182,
+  "m14": 0,
+  "m7": 0,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   7,
+   13
+  ],
+  "line": 3917,
+  "src": "chain"
+ },
+ {
+  "key": "לשוא",
+  "hebrew": "לַשָּׁוְא",
+  "G": 337,
+  "m14": 1,
+  "m7": 1,
+  "dr": 4,
+  "prime": true,
+  "factors": [
+   337
+  ],
+  "line": 3938,
+  "src": "chain"
+ },
+ {
+  "key": "השבת",
+  "hebrew": "הַשַּׁבָּת",
+  "G": 707,
+  "m14": 7,
+  "m7": 0,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   7,
+   101
+  ],
+  "line": 3959,
+  "src": "chain"
+ },
+ {
+  "key": "תחמד",
+  "hebrew": "תַחְמֹד",
+  "G": 452,
+  "m14": 4,
+  "m7": 4,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   113
+  ],
+  "line": 3980,
+  "src": "chain"
+ },
+ {
+  "key": "מזבח",
+  "hebrew": "מִזְבֵּחַ",
+  "G": 57,
+  "m14": 1,
+  "m7": 1,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   19
+  ],
+  "line": 4019,
+  "src": "chain"
+ },
+ {
+  "key": "קרנת",
+  "hebrew": "קַרְנֹת",
+  "G": 750,
+  "m14": 8,
+  "m7": 1,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   5,
+   5,
+   5
+  ],
+  "line": 4038,
+  "src": "chain"
+ },
+ {
+  "key": "כתית",
+  "hebrew": "כָּתִית",
+  "G": 830,
+  "m14": 4,
+  "m7": 4,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   83
+  ],
+  "line": 4064,
+  "src": "chain"
+ },
+ {
+  "key": "חשן",
+  "hebrew": "חֹשֶׁן",
+  "G": 358,
+  "m14": 8,
+  "m7": 1,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   179
+  ],
+  "line": 4123,
+  "src": "chain"
+ },
+ {
+  "key": "קטרת",
+  "hebrew": "קְטֹרֶת",
+  "G": 709,
+  "m14": 9,
+  "m7": 2,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   709
+  ],
+  "line": 4163,
+  "src": "chain"
+ },
+ {
+  "key": "אלהים",
+  "hebrew": "אֱלֹהִים",
+  "G": 86,
+  "m14": 2,
+  "m7": 2,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   43
+  ],
+  "line": 4257,
+  "src": "chain"
+ },
+ {
+  "key": "עגל",
+  "hebrew": "עֵגֶל",
+  "G": 103,
+  "m14": 5,
+  "m7": 5,
+  "dr": 4,
+  "prime": true,
+  "factors": [
+   103
+  ],
+  "line": 4277,
+  "src": "chain"
+ },
+ {
+  "key": "וינחם",
+  "hebrew": "וַיִּנָּחֶם",
+  "G": 114,
+  "m14": 2,
+  "m7": 2,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   19
+  ],
+  "line": 4295,
+  "src": "chain"
+ },
+ {
+  "key": "מכתב",
+  "hebrew": "מִכְתָּב",
+  "G": 462,
+  "m14": 0,
+  "m7": 0,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   7,
+   11
+  ],
+  "line": 4311,
+  "src": "chain"
+ },
+ {
+  "key": "וישבר",
+  "hebrew": "וַיְשַׁבֵּר",
+  "G": 518,
+  "m14": 0,
+  "m7": 0,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   7,
+   37
+  ],
+  "line": 4329,
+  "src": "chain"
+ },
+ {
+  "key": "מי ליהוה",
+  "hebrew": "מִי לַיהוָה",
+  "G": 106,
+  "m14": 8,
+  "m7": 1,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   53
+  ],
+  "line": 4347,
+  "src": "chain"
+ },
+ {
+  "key": "מחני",
+  "hebrew": "מְחֵנִי",
+  "G": 108,
+  "m14": 10,
+  "m7": 3,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   3,
+   3
+  ],
+  "line": 4365,
+  "src": "chain"
+ },
+ {
+  "key": "לא אעלה",
+  "hebrew": "לֹא אֶעֱלֶה",
+  "G": 146,
+  "m14": 6,
+  "m7": 6,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   73
+  ],
+  "line": 4437,
+  "src": "chain"
+ },
+ {
+  "key": "בקרבך",
+  "hebrew": "בְּקִרְבְּךָ",
+  "G": 324,
+  "m14": 2,
+  "m7": 2,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   3,
+   3,
+   3
+  ],
+  "line": 4439,
+  "src": "chain"
+ },
+ {
+  "key": "פנים אלפנים",
+  "hebrew": "פָּנִים אֶל־פָּנִים",
+  "G": 391,
+  "m14": 13,
+  "m7": 6,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   17,
+   23
+  ],
+  "line": 4459,
+  "src": "chain"
+ },
+ {
+  "key": "פניך",
+  "hebrew": "פָּנֶיךָ",
+  "G": 160,
+  "m14": 6,
+  "m7": 6,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   5
+  ],
+  "line": 4477,
+  "src": "chain"
+ },
+ {
+  "key": "הלכים",
+  "hebrew": "הֹלְכִים",
+  "G": 105,
+  "m14": 7,
+  "m7": 0,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   3,
+   5,
+   7
+  ],
+  "line": 4479,
+  "src": "chain"
+ },
+ {
+  "key": "כבדך",
+  "hebrew": "כְּבֹדֶךָ",
+  "G": 46,
+  "m14": 4,
+  "m7": 4,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   23
+  ],
+  "line": 4501,
+  "src": "chain"
+ },
+ {
+  "key": "הראני",
+  "hebrew": "הַרְאֵנִי",
+  "G": 266,
+  "m14": 0,
+  "m7": 0,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   7,
+   19
+  ],
+  "line": 4503,
+  "src": "chain"
+ },
+ {
+  "key": "נקרת",
+  "hebrew": "נִקְרַת",
+  "G": 750,
+  "m14": 8,
+  "m7": 1,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   5,
+   5,
+   5
+  ],
+  "line": 4523,
+  "src": "chain"
+ },
+ {
+  "key": "הצור",
+  "hebrew": "הַצּוּר",
+  "G": 301,
+  "m14": 7,
+  "m7": 0,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   7,
+   43
+  ],
+  "line": 4525,
+  "src": "chain"
+ },
+ {
+  "key": "יהוה יהוה",
+  "hebrew": "יְהוָה יְהוָה",
+  "G": 52,
+  "m14": 10,
+  "m7": 3,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   13
+  ],
+  "line": 4552,
+  "src": "chain"
+ },
+ {
+  "key": "רחום",
+  "hebrew": "רַחוּם",
+  "G": 248,
+  "m14": 10,
+  "m7": 3,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   31
+  ],
+  "line": 4556,
+  "src": "gloss",
+  "stated": 248,
+  "computed": 254
+ },
+ {
+  "key": "וחנון",
+  "hebrew": "וְחַנּוּן",
+  "G": 120,
+  "m14": 8,
+  "m7": 1,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   3,
+   5
+  ],
+  "line": 4558,
+  "src": "chain"
+ },
+ {
+  "key": "ונקה לא ינקה",
+  "hebrew": "וְנַקֵּה לֹא יְנַקֶּה",
+  "G": 357,
+  "m14": 7,
+  "m7": 0,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   3,
+   7,
+   17
+  ],
+  "line": 4578,
+  "src": "chain"
+ },
+ {
+  "key": "אשריו",
+  "hebrew": "אֲשֵׁרָיו",
+  "G": 517,
+  "m14": 13,
+  "m7": 6,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   11,
+   47
+  ],
+  "line": 4596,
+  "src": "chain"
+ },
+ {
+  "key": "תגדעון",
+  "hebrew": "תְּגַדֵּעוּן",
+  "G": 533,
+  "m14": 1,
+  "m7": 1,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   13,
+   41
+  ],
+  "line": 4598,
+  "src": "chain"
+ },
+ {
+  "key": "קרן",
+  "hebrew": "קָרַן",
+  "G": 350,
+  "m14": 0,
+  "m7": 0,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   5,
+   7
+  ],
+  "line": 4620,
+  "src": "chain"
+ },
+ {
+  "key": "חכםלב",
+  "hebrew": "חֲכַם־לֵב",
+  "G": 100,
+  "m14": 2,
+  "m7": 2,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   5,
+   5
+  ],
+  "line": 4703,
+  "src": "chain"
+ },
+ {
+  "key": "נשאו לבו",
+  "hebrew": "נְשָׂאוֹ לִבּוֹ",
+  "G": 383,
+  "m14": 5,
+  "m7": 5,
+  "dr": 5,
+  "prime": true,
+  "factors": [
+   383
+  ],
+  "line": 4721,
+  "src": "chain"
+ },
+ {
+  "key": "רוח אלהים",
+  "hebrew": "רוּחַ אֱלֹהִים",
+  "G": 300,
+  "m14": 6,
+  "m7": 6,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   5,
+   5
+  ],
+  "line": 4739,
+  "src": "chain"
+ },
+ {
+  "key": "ויכלא",
+  "hebrew": "וַיִּכָּלֵא",
+  "G": 67,
+  "m14": 11,
+  "m7": 4,
+  "dr": 4,
+  "prime": true,
+  "factors": [
+   67
+  ],
+  "line": 4836,
+  "src": "chain"
+ },
+ {
+  "key": "אחד",
+  "hebrew": "אֶחָד",
+  "G": 13,
+  "m14": 13,
+  "m7": 6,
+  "dr": 4,
+  "prime": true,
+  "factors": [
+   13
+  ],
+  "line": 4856,
+  "src": "chain",
+  "stated": 26,
+  "computed": 13
+ },
+ {
+  "key": "חשב",
+  "hebrew": "חֹשֵׁב",
+  "G": 310,
+  "m14": 2,
+  "m7": 2,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   31
+  ],
+  "line": 4876,
+  "src": "chain"
+ },
+ {
+  "key": "בצלאל",
+  "hebrew": "בְּצַלְאֵל",
+  "G": 153,
+  "m14": 13,
+  "m7": 6,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   3,
+   3,
+   17
+  ],
+  "line": 4910,
+  "src": "chain"
+ },
+ {
+  "key": "כרובים",
+  "hebrew": "כְּרוּבִים",
+  "G": 278,
+  "m14": 12,
+  "m7": 5,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   139
+  ],
+  "line": 4928,
+  "src": "chain"
+ },
+ {
+  "key": "מראה",
+  "hebrew": "מַרְאָה",
+  "G": 246,
+  "m14": 8,
+  "m7": 1,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   41
+  ],
+  "line": 4990,
+  "src": "chain"
+ },
+ {
+  "key": "צבא",
+  "hebrew": "צָבָא",
+  "G": 93,
+  "m14": 9,
+  "m7": 2,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   31
+  ],
+  "line": 4992,
+  "src": "chain"
+ },
+ {
+  "key": "קדש ליהוה",
+  "hebrew": "קֹדֶשׁ לַיהוָה",
+  "G": 460,
+  "m14": 12,
+  "m7": 5,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   5,
+   23
+  ],
+  "line": 5052,
+  "src": "chain"
+ },
+ {
+  "key": "ויברך",
+  "hebrew": "וַיְבָרֶךְ",
+  "G": 238,
+  "m14": 0,
+  "m7": 0,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   7,
+   17
+  ],
+  "line": 5086,
+  "src": "chain"
+ },
+ {
+  "key": "באחד לחדש",
+  "hebrew": "בְּאֶחָד לַחֹדֶשׁ",
+  "G": 357,
+  "m14": 7,
+  "m7": 0,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   3,
+   7,
+   17
+  ],
+  "line": 5136,
+  "src": "chain"
+ },
+ {
+  "key": "שמן",
+  "hebrew": "שֶׁמֶן",
+  "G": 390,
+  "m14": 12,
+  "m7": 5,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   5,
+   13
+  ],
+  "line": 5156,
+  "src": "gloss"
+ },
+ {
+  "key": "משחה",
+  "hebrew": "מִשְׁחָה",
+  "G": 345,
+  "m14": 9,
+  "m7": 2,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   5,
+   23
+  ],
+  "line": 5157,
+  "src": "gloss",
+  "stated": 345,
+  "computed": 353
+ },
+ {
+  "key": "הוקם",
+  "hebrew": "הוּקַם",
+  "G": 151,
+  "m14": 11,
+  "m7": 4,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   151
+  ],
+  "line": 5177,
+  "src": "chain"
+ },
+ {
+  "key": "העדת",
+  "hebrew": "הָעֵדֻת",
+  "G": 479,
+  "m14": 3,
+  "m7": 3,
+  "dr": 2,
+  "prime": true,
+  "factors": [
+   479
+  ],
+  "line": 5195,
+  "src": "chain"
+ },
+ {
+  "key": "וכבוד יהוה",
+  "hebrew": "וּכְבוֹד יְהוָה",
+  "G": 58,
+  "m14": 2,
+  "m7": 2,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   29
+  ],
+  "line": 5215,
+  "src": "chain"
+ },
+ {
+  "key": "מלא",
+  "hebrew": "מָלֵא",
+  "G": 71,
+  "m14": 1,
+  "m7": 1,
+  "dr": 8,
+  "prime": true,
+  "factors": [
+   71
+  ],
+  "line": 5216,
+  "src": "chain"
+ },
+ {
+  "key": "ענן",
+  "hebrew": "עֲנַן",
+  "G": 170,
+  "m14": 2,
+  "m7": 2,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   17
+  ],
+  "line": 5236,
+  "src": "chain"
+ },
+ {
+  "key": "ויקרא",
+  "hebrew": "וַיִּקְרָא",
+  "G": 317,
+  "m14": 9,
+  "m7": 2,
+  "dr": 2,
+  "prime": true,
+  "factors": [
+   317
+  ],
+  "line": 5265,
+  "src": "chain",
+  "stated": 6,
+  "computed": 317
+ },
+ {
+  "key": "עלה",
+  "hebrew": "עֹלָה",
+  "G": 105,
+  "m14": 7,
+  "m7": 0,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   3,
+   5,
+   7
+  ],
+  "line": 5312,
+  "src": "chain"
+ },
+ {
+  "key": "צאן",
+  "hebrew": "צֹאן",
+  "G": 141,
+  "m14": 1,
+  "m7": 1,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   3,
+   47
+  ],
+  "line": 5339,
+  "src": "chain"
+ },
+ {
+  "key": "מנחה",
+  "hebrew": "מִנְחָה",
+  "G": 103,
+  "m14": 5,
+  "m7": 5,
+  "dr": 4,
+  "prime": true,
+  "factors": [
+   103
+  ],
+  "line": 5401,
+  "src": "chain"
+ },
+ {
+  "key": "סלת",
+  "hebrew": "סֹלֶת",
+  "G": 490,
+  "m14": 0,
+  "m7": 0,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   7,
+   7
+  ],
+  "line": 5402,
+  "src": "chain"
+ },
+ {
+  "key": "תנור",
+  "hebrew": "תַּנּוּר",
+  "G": 656,
+  "m14": 12,
+  "m7": 5,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   41
+  ],
+  "line": 5428,
+  "src": "chain"
+ },
+ {
+  "key": "מחבת",
+  "hebrew": "מַחֲבַת",
+  "G": 450,
+  "m14": 2,
+  "m7": 2,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   3,
+   5,
+   5
+  ],
+  "line": 5429,
+  "src": "chain"
+ },
+ {
+  "key": "מרחשת",
+  "hebrew": "מַרְחֶשֶׁת",
+  "G": 948,
+  "m14": 10,
+  "m7": 3,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   79
+  ],
+  "line": 5430,
+  "src": "chain"
+ },
+ {
+  "key": "מלח",
+  "hebrew": "מֶלַח",
+  "G": 78,
+  "m14": 8,
+  "m7": 1,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   13
+  ],
+  "line": 5457,
+  "src": "chain"
+ },
+ {
+  "key": "שלמים",
+  "hebrew": "שְׁלָמִים",
+  "G": 420,
+  "m14": 0,
+  "m7": 0,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   5,
+   7
+  ],
+  "line": 5498,
+  "src": "chain"
+ },
+ {
+  "key": "אשם",
+  "hebrew": "אָשָׁם",
+  "G": 341,
+  "m14": 5,
+  "m7": 5,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   11,
+   31
+  ],
+  "line": 5605,
+  "src": "chain"
+ },
+ {
+  "key": "אש",
+  "hebrew": "אֵשׁ",
+  "G": 301,
+  "m14": 7,
+  "m7": 0,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   7,
+   43
+  ],
+  "line": 5657,
+  "src": "chain"
+ },
+ {
+  "key": "ריח ניחוח",
+  "hebrew": "רֵיחַ נִיחוֹחַ",
+  "G": 218,
+  "m14": 8,
+  "m7": 1,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   109
+  ],
+  "line": 5768,
+  "src": "sum"
+ },
+ {
+  "key": "דוד",
+  "hebrew": "דָּוִד",
+  "G": 14,
+  "m14": 0,
+  "m7": 0,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   7
+  ],
+  "line": 5770,
+  "src": "gloss",
+  "stated": 4,
+  "computed": 14
+ },
+ {
+  "key": "קרבן",
+  "hebrew": "קָרְבָּן",
+  "G": 352,
+  "m14": 2,
+  "m7": 2,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   11
+  ],
+  "line": 5792,
+  "src": "chain"
+ },
+ {
+  "key": "וידם",
+  "hebrew": "וַיִּדֹּם",
+  "G": 6,
+  "m14": 6,
+  "m7": 6,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   3
+  ],
+  "line": 6048,
+  "src": "gloss",
+  "stated": 6,
+  "computed": 60
+ },
+ {
+  "key": "השמן",
+  "hebrew": "הַשָּׁמֶן",
+  "G": 395,
+  "m14": 3,
+  "m7": 3,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   5,
+   79
+  ],
+  "line": 6482,
+  "src": "chain"
+ },
+ {
+  "key": "זב",
+  "hebrew": "זָב",
+  "G": 9,
+  "m14": 9,
+  "m7": 2,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   3,
+   3
+  ],
+  "line": 6553,
+  "src": "chain"
+ },
+ {
+  "key": "כפרת",
+  "hebrew": "כַּפֹּרֶת",
+  "G": 700,
+  "m14": 0,
+  "m7": 0,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   5,
+   5,
+   7
+  ],
+  "line": 6585,
+  "src": "chain"
+ },
+ {
+  "key": "נפש",
+  "hebrew": "נֶפֶשׁ",
+  "G": 430,
+  "m14": 10,
+  "m7": 3,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   43
+  ],
+  "line": 6672,
+  "src": "chain"
+ },
+ {
+  "key": "דם",
+  "hebrew": "דָּם",
+  "G": 44,
+  "m14": 2,
+  "m7": 2,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   11
+  ],
+  "line": 6690,
+  "src": "chain"
+ },
+ {
+  "key": "ערוה",
+  "hebrew": "עֶרְוָה",
+  "G": 281,
+  "m14": 1,
+  "m7": 1,
+  "dr": 2,
+  "prime": true,
+  "factors": [
+   281
+  ],
+  "line": 6748,
+  "src": "chain"
+ },
+ {
+  "key": "גלה",
+  "hebrew": "גִּלָּה",
+  "G": 38,
+  "m14": 10,
+  "m7": 3,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   19
+  ],
+  "line": 6749,
+  "src": "chain"
+ },
+ {
+  "key": "קדוש",
+  "hebrew": "קָדוֹשׁ",
+  "G": 410,
+  "m14": 4,
+  "m7": 4,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   41
+  ],
+  "line": 6785,
+  "src": "chain"
+ },
+ {
+  "key": "ואהבת",
+  "hebrew": "וְאָהַבְתָּ",
+  "G": 414,
+  "m14": 8,
+  "m7": 1,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   3,
+   23
+  ],
+  "line": 6822,
+  "src": "chain"
+ },
+ {
+  "key": "לרעך",
+  "hebrew": "לְרֵעֲךָ",
+  "G": 320,
+  "m14": 12,
+  "m7": 5,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   5
+  ],
+  "line": 6823,
+  "src": "chain"
+ },
+ {
+  "key": "מות",
+  "hebrew": "מוֹת",
+  "G": 446,
+  "m14": 12,
+  "m7": 5,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   223
+  ],
+  "line": 6874,
+  "src": "chain"
+ },
+ {
+  "key": "יומת",
+  "hebrew": "יוּמָת",
+  "G": 456,
+  "m14": 8,
+  "m7": 1,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   3,
+   19
+  ],
+  "line": 6875,
+  "src": "chain"
+ },
+ {
+  "key": "כהן",
+  "hebrew": "כֹּהֵן",
+  "G": 75,
+  "m14": 5,
+  "m7": 5,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   5,
+   5
+  ],
+  "line": 6922,
+  "src": "chain"
+ },
+ {
+  "key": "הגדול",
+  "hebrew": "הַגָּדוֹל",
+  "G": 48,
+  "m14": 6,
+  "m7": 6,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   3
+  ],
+  "line": 6926,
+  "src": "chain"
+ },
+ {
+  "key": "קדש",
+  "hebrew": "קֹדֶשׁ",
+  "G": 404,
+  "m14": 12,
+  "m7": 5,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   101
+  ],
+  "line": 7011,
+  "src": "chain"
+ },
+ {
+  "key": "תמים",
+  "hebrew": "תָּמִים",
+  "G": 490,
+  "m14": 0,
+  "m7": 0,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   7,
+   7
+  ],
+  "line": 7043,
+  "src": "chain"
+ },
+ {
+  "key": "שבתון",
+  "hebrew": "שַׁבָּתוֹן",
+  "G": 758,
+  "m14": 2,
+  "m7": 2,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   379
+  ],
+  "line": 7077,
+  "src": "chain"
+ },
+ {
+  "key": "ראשית",
+  "hebrew": "רֵאשִׁית",
+  "G": 911,
+  "m14": 1,
+  "m7": 1,
+  "dr": 2,
+  "prime": true,
+  "factors": [
+   911
+  ],
+  "line": 7141,
+  "src": "chain"
+ },
+ {
+  "key": "סכה",
+  "hebrew": "סֻכָּה",
+  "G": 85,
+  "m14": 1,
+  "m7": 1,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   5,
+   17
+  ],
+  "line": 7273,
+  "src": "chain"
+ },
+ {
+  "key": "נר",
+  "hebrew": "נֵר",
+  "G": 250,
+  "m14": 12,
+  "m7": 5,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   5,
+   5
+  ],
+  "line": 7307,
+  "src": "chain"
+ },
+ {
+  "key": "לחם",
+  "hebrew": "לֶחֶם",
+  "G": 78,
+  "m14": 8,
+  "m7": 1,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   13
+  ],
+  "line": 7309,
+  "src": "chain"
+ },
+ {
+  "key": "ויקב",
+  "hebrew": "וַיִּקֹּב",
+  "G": 118,
+  "m14": 6,
+  "m7": 6,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   59
+  ],
+  "line": 7339,
+  "src": "chain"
+ },
+ {
+  "key": "ושבתה",
+  "hebrew": "וְשָׁבְתָה",
+  "G": 713,
+  "m14": 13,
+  "m7": 6,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   23,
+   31
+  ],
+  "line": 7369,
+  "src": "chain"
+ },
+ {
+  "key": "יובל",
+  "hebrew": "יוֹבֵל",
+  "G": 48,
+  "m14": 6,
+  "m7": 6,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   3
+  ],
+  "line": 7411,
+  "src": "chain"
+ },
+ {
+  "key": "דרור",
+  "hebrew": "דְּרוֹר",
+  "G": 410,
+  "m14": 4,
+  "m7": 4,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   41
+  ],
+  "line": 7415,
+  "src": "chain"
+ },
+ {
+  "key": "גאלה",
+  "hebrew": "גְּאֻלָּה",
+  "G": 39,
+  "m14": 11,
+  "m7": 4,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   13
+  ],
+  "line": 7449,
+  "src": "chain"
+ },
+ {
+  "key": "והתהלכתי",
+  "hebrew": "וְהִתְהַלַּכְתִּי",
+  "G": 876,
+  "m14": 8,
+  "m7": 1,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   73
+  ],
+  "line": 7481,
+  "src": "chain"
+ },
+ {
+  "key": "בתוככם",
+  "hebrew": "בְּתוֹכְכֶם",
+  "G": 488,
+  "m14": 12,
+  "m7": 5,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   61
+  ],
+  "line": 7483,
+  "src": "chain"
+ },
+ {
+  "key": "ערכך",
+  "hebrew": "עֶרְכְּךָ",
+  "G": 310,
+  "m14": 2,
+  "m7": 2,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   31
+  ],
+  "line": 7583,
+  "src": "chain"
+ },
+ {
+  "key": "שאו",
+  "hebrew": "שְׂאוּ",
+  "G": 300,
+  "m14": 6,
+  "m7": 6,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   5,
+   5
+  ],
+  "line": 7721,
+  "src": "gloss",
+  "stated": 300,
+  "computed": 307
+ },
+ {
+  "key": "אתראש",
+  "hebrew": "אֶת־רֹאשׁ",
+  "G": 1,
+  "m14": 1,
+  "m7": 1,
+  "dr": 1,
+  "prime": false,
+  "factors": [],
+  "line": 7722,
+  "src": "gloss",
+  "stated": 1,
+  "computed": 902
+ },
+ {
+  "key": "פקדים",
+  "hebrew": "פְּקֻדִים",
+  "G": 794,
+  "m14": 10,
+  "m7": 3,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   397
+  ],
+  "line": 7814,
+  "src": "chain"
+ },
+ {
+  "key": "ישראל",
+  "hebrew": "יִשְׂרָאֵל",
+  "G": 10,
+  "m14": 10,
+  "m7": 3,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   5
+  ],
+  "line": 7822,
+  "src": "gloss",
+  "stated": 10,
+  "computed": 541
+ },
+ {
+  "key": "קדמה",
+  "hebrew": "קֵדְמָה",
+  "G": 100,
+  "m14": 2,
+  "m7": 2,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   5,
+   5
+  ],
+  "line": 7906,
+  "src": "gloss",
+  "stated": 100,
+  "computed": 149
+ },
+ {
+  "key": "תימנה",
+  "hebrew": "תֵּימָנָה",
+  "G": 400,
+  "m14": 8,
+  "m7": 1,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   5,
+   5
+  ],
+  "line": 7907,
+  "src": "gloss",
+  "stated": 400,
+  "computed": 505
+ },
+ {
+  "key": "ימה",
+  "hebrew": "יָמָּה",
+  "G": 10,
+  "m14": 10,
+  "m7": 3,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   5
+  ],
+  "line": 7908,
+  "src": "gloss",
+  "stated": 10,
+  "computed": 55
+ },
+ {
+  "key": "צפנה",
+  "hebrew": "צָפֹנָה",
+  "G": 90,
+  "m14": 6,
+  "m7": 6,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   3,
+   5
+  ],
+  "line": 7909,
+  "src": "gloss",
+  "stated": 90,
+  "computed": 225
+ },
+ {
+  "key": "פדויי",
+  "hebrew": "פְּדוּיֵי",
+  "G": 110,
+  "m14": 12,
+  "m7": 5,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   11
+  ],
+  "line": 8052,
+  "src": "chain"
+ },
+ {
+  "key": "המים",
+  "hebrew": "הַמַּיִם",
+  "G": 655,
+  "m14": 11,
+  "m7": 4,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   5,
+   131
+  ],
+  "line": 8181,
+  "src": "chain"
+ },
+ {
+  "key": "המרים",
+  "hebrew": "הַמָּרִים",
+  "G": 855,
+  "m14": 1,
+  "m7": 1,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   3,
+   3,
+   5,
+   19
+  ],
+  "line": 8182,
+  "src": "chain",
+  "stated": 855,
+  "computed": 295
+ },
+ {
+  "key": "מי",
+  "hebrew": "מֵי",
+  "G": 50,
+  "m14": 8,
+  "m7": 1,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   5
+  ],
+  "line": 8189,
+  "src": "chain"
+ },
+ {
+  "key": "נזיר",
+  "hebrew": "נָזִיר",
+  "G": 267,
+  "m14": 1,
+  "m7": 1,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   3,
+   89
+  ],
+  "line": 8272,
+  "src": "chain"
+ },
+ {
+  "key": "שלמה",
+  "hebrew": "שְׁלֹמֹה",
+  "G": 300,
+  "m14": 6,
+  "m7": 6,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   5,
+   5
+  ],
+  "line": 8274,
+  "src": "gloss",
+  "stated": 300,
+  "computed": 375
+ },
+ {
+  "key": "יברכך",
+  "hebrew": "יְבָרֶכְךָ",
+  "G": 732,
+  "m14": 4,
+  "m7": 4,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   61
+  ],
+  "line": 8344,
+  "src": "chain"
+ },
+ {
+  "key": "יהוה",
+  "hebrew": "יְהוָה",
+  "G": 26,
+  "m14": 12,
+  "m7": 5,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   13
+  ],
+  "line": 8345,
+  "src": "chain"
+ },
+ {
+  "key": "וישמרך",
+  "hebrew": "וְיִשְׁמְרֶךָ",
+  "G": 1,
+  "m14": 1,
+  "m7": 1,
+  "dr": 1,
+  "prime": false,
+  "factors": [],
+  "line": 8346,
+  "src": "chain"
+ },
+ {
+  "key": "יאר",
+  "hebrew": "יָאֵר",
+  "G": 211,
+  "m14": 1,
+  "m7": 1,
+  "dr": 4,
+  "prime": true,
+  "factors": [
+   211
+  ],
+  "line": 8389,
+  "src": "chain"
+ },
+ {
+  "key": "פניו",
+  "hebrew": "פָּנָיו",
+  "G": 146,
+  "m14": 6,
+  "m7": 6,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   73
+  ],
+  "line": 8391,
+  "src": "chain"
+ },
+ {
+  "key": "אליך",
+  "hebrew": "אֵלֶיךָ",
+  "G": 541,
+  "m14": 9,
+  "m7": 2,
+  "dr": 1,
+  "prime": true,
+  "factors": [
+   541
+  ],
+  "line": 8392,
+  "src": "chain",
+  "stated": 541,
+  "computed": 61
+ },
+ {
+  "key": "ויחנך",
+  "hebrew": "וִיחֻנֶּךָּ",
+  "G": 574,
+  "m14": 0,
+  "m7": 0,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   7,
+   41
+  ],
+  "line": 8393,
+  "src": "chain"
+ },
+ {
+  "key": "ישא",
+  "hebrew": "יִשָּׂא",
+  "G": 311,
+  "m14": 3,
+  "m7": 3,
+  "dr": 5,
+  "prime": true,
+  "factors": [
+   311
+  ],
+  "line": 8423,
+  "src": "chain"
+ },
+ {
+  "key": "וישם",
+  "hebrew": "וְיָשֵׂם",
+  "G": 356,
+  "m14": 6,
+  "m7": 6,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   89
+  ],
+  "line": 8427,
+  "src": "chain"
+ },
+ {
+  "key": "מנורה",
+  "hebrew": "מְּנוֹרָה",
+  "G": 301,
+  "m14": 7,
+  "m7": 0,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   7,
+   43
+  ],
+  "line": 8604,
+  "src": "chain"
+ },
+ {
+  "key": "חטאת",
+  "hebrew": "חַטָּאת",
+  "G": 50,
+  "m14": 8,
+  "m7": 1,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   5
+  ],
+  "line": 8661,
+  "src": "gloss",
+  "stated": 50,
+  "computed": 418
+ },
+ {
+  "key": "ישוע",
+  "hebrew": "יֵשׁוּעַ",
+  "G": 10,
+  "m14": 10,
+  "m7": 3,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   5
+  ],
+  "line": 8662,
+  "src": "gloss",
+  "stated": 10,
+  "computed": 386
+ },
+ {
+  "key": "דרך",
+  "hebrew": "דֶרֶךְ",
+  "G": 704,
+  "m14": 4,
+  "m7": 4,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   11
+  ],
+  "line": 8776,
+  "src": "chain"
+ },
+ {
+  "key": "הענן",
+  "hebrew": "הֶעָנָן",
+  "G": 825,
+  "m14": 13,
+  "m7": 6,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   3,
+   5,
+   5,
+   11
+  ],
+  "line": 8838,
+  "src": "chain"
+ },
+ {
+  "key": "חצצרה",
+  "hebrew": "חֲצֹצְרָה",
+  "G": 393,
+  "m14": 1,
+  "m7": 1,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   3,
+   131
+  ],
+  "line": 8923,
+  "src": "chain"
+ },
+ {
+  "key": "תבערה",
+  "hebrew": "תַּבְעֵרָה",
+  "G": 677,
+  "m14": 5,
+  "m7": 5,
+  "dr": 2,
+  "prime": true,
+  "factors": [
+   677
+  ],
+  "line": 8982,
+  "src": "chain"
+ },
+ {
+  "key": "ואצלתי",
+  "hebrew": "וְאָצַלְתִּי",
+  "G": 537,
+  "m14": 5,
+  "m7": 5,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   3,
+   179
+  ],
+  "line": 9004,
+  "src": "chain"
+ },
+ {
+  "key": "ענו",
+  "hebrew": "עָנָו",
+  "G": 126,
+  "m14": 0,
+  "m7": 0,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   3,
+   7
+  ],
+  "line": 9035,
+  "src": "chain"
+ },
+ {
+  "key": "אשכול",
+  "hebrew": "אֶשְׁכּוֹל",
+  "G": 357,
+  "m14": 7,
+  "m7": 0,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   3,
+   7,
+   17
+  ],
+  "line": 9088,
+  "src": "chain"
+ },
+ {
+  "key": "ציצת",
+  "hebrew": "צִיצִת",
+  "G": 600,
+  "m14": 12,
+  "m7": 5,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   3,
+   5,
+   5
+  ],
+  "line": 9191,
+  "src": "chain"
+ },
+ {
+  "key": "פתיל תכלת",
+  "hebrew": "פְּתִיל תְּכֵלֶת",
+  "G": 1380,
+  "m14": 8,
+  "m7": 1,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   5,
+   23
+  ],
+  "line": 9216,
+  "src": "chain"
+ },
+ {
+  "key": "פצתה",
+  "hebrew": "פָּצְתָה",
+  "G": 575,
+  "m14": 1,
+  "m7": 1,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   5,
+   5,
+   23
+  ],
+  "line": 9242,
+  "src": "chain"
+ },
+ {
+  "key": "מחתה",
+  "hebrew": "מַּחְתָּה",
+  "G": 453,
+  "m14": 5,
+  "m7": 5,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   151
+  ],
+  "line": 9264,
+  "src": "chain"
+ },
+ {
+  "key": "שקד",
+  "hebrew": "שָׁקֵד",
+  "G": 404,
+  "m14": 12,
+  "m7": 5,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   101
+  ],
+  "line": 9297,
+  "src": "chain"
+ },
+ {
+  "key": "תשאו",
+  "hebrew": "תִּשְׂאוּ",
+  "G": 707,
+  "m14": 7,
+  "m7": 0,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   7,
+   101
+  ],
+  "line": 9341,
+  "src": "chain"
+ },
+ {
+  "key": "תרומה",
+  "hebrew": "תְּרוּמָה",
+  "G": 651,
+  "m14": 7,
+  "m7": 0,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   7,
+   31
+  ],
+  "line": 9364,
+  "src": "chain"
+ },
+ {
+  "key": "תנופה",
+  "hebrew": "תְּנוּפָה",
+  "G": 541,
+  "m14": 9,
+  "m7": 2,
+  "dr": 1,
+  "prime": true,
+  "factors": [
+   541
+  ],
+  "line": 9365,
+  "src": "chain"
+ },
+ {
+  "key": "תרומה תנופה",
+  "hebrew": "תְּרוּמָה תְּנוּפָה",
+  "G": 651,
+  "m14": 7,
+  "m7": 0,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   7,
+   31
+  ],
+  "line": 9366,
+  "src": "sum"
+ },
+ {
+  "key": "מעשר",
+  "hebrew": "מַּעֲשֵׂר",
+  "G": 610,
+  "m14": 8,
+  "m7": 1,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   61
+  ],
+  "line": 9388,
+  "src": "chain"
+ },
+ {
+  "key": "פרה",
+  "hebrew": "פָרָה",
+  "G": 285,
+  "m14": 5,
+  "m7": 5,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   3,
+   5,
+   19
+  ],
+  "line": 9443,
+  "src": "chain"
+ },
+ {
+  "key": "אדמה",
+  "hebrew": "אֲדֻמָּה",
+  "G": 50,
+  "m14": 8,
+  "m7": 1,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   5
+  ],
+  "line": 9444,
+  "src": "chain"
+ },
+ {
+  "key": "אפר",
+  "hebrew": "אֵפֶר",
+  "G": 281,
+  "m14": 1,
+  "m7": 1,
+  "dr": 2,
+  "prime": true,
+  "factors": [
+   281
+  ],
+  "line": 9482,
+  "src": "chain"
+ },
+ {
+  "key": "הפרה",
+  "hebrew": "הַפָּרָה",
+  "G": 290,
+  "m14": 10,
+  "m7": 3,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   29
+  ],
+  "line": 9483,
+  "src": "chain"
+ },
+ {
+  "key": "מרים",
+  "hebrew": "מִרְיָם",
+  "G": 290,
+  "m14": 10,
+  "m7": 3,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   29
+  ],
+  "line": 9502,
+  "src": "chain"
+ },
+ {
+  "key": "ויך",
+  "hebrew": "וַיַּךְ",
+  "G": 36,
+  "m14": 8,
+  "m7": 1,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   3
+  ],
+  "line": 9530,
+  "src": "chain"
+ },
+ {
+  "key": "אהרן",
+  "hebrew": "אַהֲרֹן",
+  "G": 256,
+  "m14": 4,
+  "m7": 4,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "line": 9560,
+  "src": "chain"
+ },
+ {
+  "key": "אלעזר",
+  "hebrew": "אֶלְעָזָר",
+  "G": 308,
+  "m14": 0,
+  "m7": 0,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   7,
+   11
+  ],
+  "line": 9561,
+  "src": "chain"
+ },
+ {
+  "key": "נחש",
+  "hebrew": "נְחַשׁ",
+  "G": 358,
+  "m14": 8,
+  "m7": 1,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   179
+  ],
+  "line": 9590,
+  "src": "chain"
+ },
+ {
+  "key": "נחשת",
+  "hebrew": "נְחֹשֶׁת",
+  "G": 758,
+  "m14": 2,
+  "m7": 2,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   379
+  ],
+  "line": 9591,
+  "src": "chain"
+ },
+ {
+  "key": "סיחן",
+  "hebrew": "סִיחֹן",
+  "G": 128,
+  "m14": 2,
+  "m7": 2,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "line": 9630,
+  "src": "chain"
+ },
+ {
+  "key": "בלעם",
+  "hebrew": "בִּלְעָם",
+  "G": 142,
+  "m14": 2,
+  "m7": 2,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   71
+  ],
+  "line": 9658,
+  "src": "chain"
+ },
+ {
+  "key": "בלק",
+  "hebrew": "בָּלָק",
+  "G": 132,
+  "m14": 6,
+  "m7": 6,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   11
+  ],
+  "line": 9659,
+  "src": "chain"
+ },
+ {
+  "key": "אתון",
+  "hebrew": "אָתוֹן",
+  "G": 457,
+  "m14": 9,
+  "m7": 2,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   457
+  ],
+  "line": 9675,
+  "src": "chain"
+ },
+ {
+  "key": "לא איש אל",
+  "hebrew": "לֹא אִישׁ אֵל",
+  "G": 373,
+  "m14": 9,
+  "m7": 2,
+  "dr": 4,
+  "prime": true,
+  "factors": [
+   373
+  ],
+  "line": 9729,
+  "src": "chain"
+ },
+ {
+  "key": "כוכב",
+  "hebrew": "כּוֹכָב",
+  "G": 48,
+  "m14": 6,
+  "m7": 6,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   3
+  ],
+  "line": 9760,
+  "src": "chain"
+ },
+ {
+  "key": "שבט",
+  "hebrew": "שֵׁבֶט",
+  "G": 311,
+  "m14": 3,
+  "m7": 3,
+  "dr": 5,
+  "prime": true,
+  "factors": [
+   311
+  ],
+  "line": 9761,
+  "src": "chain"
+ },
+ {
+  "key": "פינחס",
+  "hebrew": "פִּינְחָס",
+  "G": 208,
+  "m14": 12,
+  "m7": 5,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   13
+  ],
+  "line": 9806,
+  "src": "chain"
+ },
+ {
+  "key": "מחלה",
+  "hebrew": "מַחְלָה",
+  "G": 83,
+  "m14": 13,
+  "m7": 6,
+  "dr": 2,
+  "prime": true,
+  "factors": [
+   83
+  ],
+  "line": 9900,
+  "src": "chain"
+ },
+ {
+  "key": "נעה",
+  "hebrew": "נֹעָה",
+  "G": 125,
+  "m14": 13,
+  "m7": 6,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   5,
+   5,
+   5
+  ],
+  "line": 9901,
+  "src": "chain"
+ },
+ {
+  "key": "חגלה",
+  "hebrew": "חָגְלָה",
+  "G": 46,
+  "m14": 4,
+  "m7": 4,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   23
+  ],
+  "line": 9902,
+  "src": "chain"
+ },
+ {
+  "key": "מלכה",
+  "hebrew": "מִלְכָּה",
+  "G": 95,
+  "m14": 11,
+  "m7": 4,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   5,
+   19
+  ],
+  "line": 9903,
+  "src": "chain"
+ },
+ {
+  "key": "תרצה",
+  "hebrew": "תִרְצָה",
+  "G": 695,
+  "m14": 9,
+  "m7": 2,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   5,
+   139
+  ],
+  "line": 9904,
+  "src": "chain"
+ },
+ {
+  "key": "תמיד",
+  "hebrew": "תָּמִיד",
+  "G": 454,
+  "m14": 6,
+  "m7": 6,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   227
+  ],
+  "line": 10017,
+  "src": "chain"
+ },
+ {
+  "key": "קרבני",
+  "hebrew": "קָרְבָּנִי",
+  "G": 362,
+  "m14": 12,
+  "m7": 5,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   181
+  ],
+  "line": 10018,
+  "src": "chain"
+ },
+ {
+  "key": "שבת",
+  "hebrew": "שַׁבָּת",
+  "G": 702,
+  "m14": 2,
+  "m7": 2,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   3,
+   3,
+   13
+  ],
+  "line": 10045,
+  "src": "chain"
+ },
+ {
+  "key": "תרועה",
+  "hebrew": "תְּרוּעָה",
+  "G": 681,
+  "m14": 9,
+  "m7": 2,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   3,
+   227
+  ],
+  "line": 10136,
+  "src": "chain"
+ },
+ {
+  "key": "כפרים",
+  "hebrew": "כִּפֻּרִים",
+  "G": 350,
+  "m14": 0,
+  "m7": 0,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   5,
+   7
+  ],
+  "line": 10158,
+  "src": "chain"
+ },
+ {
+  "key": "צלפחד",
+  "hebrew": "צְלָפְחָד",
+  "G": 212,
+  "m14": 2,
+  "m7": 2,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   53
+  ],
+  "line": 10452,
+  "src": "chain"
+ },
+ {
+  "key": "מדבר",
+  "hebrew": "מִדְבָּר",
+  "G": 246,
+  "m14": 8,
+  "m7": 1,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   41
+  ],
+  "line": 10496,
+  "src": "chain",
+  "stated": 40,
+  "computed": 246
+ },
+ {
+  "key": "תתגרו",
+  "hebrew": "תִּתְגָּרוּ",
+  "G": 1009,
+  "m14": 1,
+  "m7": 1,
+  "dr": 1,
+  "prime": true,
+  "factors": [
+   1009
+  ],
+  "line": 10770,
+  "src": "chain"
+ },
+ {
+  "key": "סיני",
+  "hebrew": "סִינַי",
+  "G": 60,
+  "m14": 4,
+  "m7": 4,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   5
+  ],
+  "line": 11043,
+  "src": "gloss",
+  "stated": 60,
+  "computed": 130
+ },
+ {
+  "key": "היום",
+  "hebrew": "הַיּוֹם",
+  "G": 61,
+  "m14": 5,
+  "m7": 5,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   61
+  ],
+  "line": 11046,
+  "src": "chain"
+ },
+ {
+  "key": "חי",
+  "hebrew": "חַי",
+  "G": 8,
+  "m14": 8,
+  "m7": 1,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2
+  ],
+  "line": 11047,
+  "src": "gloss",
+  "stated": 8,
+  "computed": 18
+ },
+ {
+  "key": "מים",
+  "hebrew": "מַיִם",
+  "G": 90,
+  "m14": 6,
+  "m7": 6,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   3,
+   5
+  ],
+  "line": 11399,
+  "src": "gloss"
+ },
+ {
+  "key": "לוחת",
+  "hebrew": "לוּחֹת",
+  "G": 444,
+  "m14": 10,
+  "m7": 3,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   37
+  ],
+  "line": 11605,
+  "src": "chain",
+  "stated": 30,
+  "computed": 444
+ },
+ {
+  "key": "אשברם",
+  "hebrew": "אֲשַׁבְּרֵם",
+  "G": 543,
+  "m14": 11,
+  "m7": 4,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   181
+  ],
+  "line": 11638,
+  "src": "chain"
+ },
+ {
+  "key": "אתנפל",
+  "hebrew": "אֶתְנַפַּל",
+  "G": 561,
+  "m14": 1,
+  "m7": 1,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   11,
+   17
+  ],
+  "line": 11667,
+  "src": "chain"
+ },
+ {
+  "key": "כראשנים",
+  "hebrew": "כָּרִאשֹׁנִים",
+  "G": 622,
+  "m14": 6,
+  "m7": 6,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   311
+  ],
+  "line": 11710,
+  "src": "chain"
+ },
+ {
+  "key": "שאל",
+  "hebrew": "שֹׁאֵל",
+  "G": 331,
+  "m14": 9,
+  "m7": 2,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   331
+  ],
+  "line": 11739,
+  "src": "chain"
+ },
+ {
+  "key": "ערלת",
+  "hebrew": "עָרְלַת",
+  "G": 700,
+  "m14": 0,
+  "m7": 0,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   5,
+   5,
+   7
+  ],
+  "line": 11773,
+  "src": "chain"
+ },
+ {
+  "key": "גרזים",
+  "hebrew": "גְּרִזִים",
+  "G": 260,
+  "m14": 8,
+  "m7": 1,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   5,
+   13
+  ],
+  "line": 11817,
+  "src": "chain"
+ },
+ {
+  "key": "עיבל",
+  "hebrew": "עֵיבָל",
+  "G": 112,
+  "m14": 0,
+  "m7": 0,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   7
+  ],
+  "line": 11819,
+  "src": "chain"
+ },
+ {
+  "key": "אות",
+  "hebrew": "אוֹת",
+  "G": 407,
+  "m14": 1,
+  "m7": 1,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   11,
+   37
+  ],
+  "line": 11860,
+  "src": "chain"
+ },
+ {
+  "key": "המקום",
+  "hebrew": "הַמָּקוֹם",
+  "G": 191,
+  "m14": 9,
+  "m7": 2,
+  "dr": 2,
+  "prime": true,
+  "factors": [
+   191
+  ],
+  "line": 11896,
+  "src": "chain"
+ },
+ {
+  "key": "עלתיך",
+  "hebrew": "עֹלֹתֶיךָ",
+  "G": 530,
+  "m14": 12,
+  "m7": 5,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   53
+  ],
+  "line": 11931,
+  "src": "chain"
+ },
+ {
+  "key": "חלום",
+  "hebrew": "חֲלוֹם",
+  "G": 84,
+  "m14": 0,
+  "m7": 0,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   7
+  ],
+  "line": 11963,
+  "src": "chain"
+ },
+ {
+  "key": "בליעל",
+  "hebrew": "בְּלִיַּעַל",
+  "G": 142,
+  "m14": 2,
+  "m7": 2,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   71
+  ],
+  "line": 12000,
+  "src": "chain"
+ },
+ {
+  "key": "פרסה",
+  "hebrew": "פַּרְסָה",
+  "G": 345,
+  "m14": 9,
+  "m7": 2,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   5,
+   23
+  ],
+  "line": 12037,
+  "src": "chain"
+ },
+ {
+  "key": "גרה",
+  "hebrew": "גֵּרָה",
+  "G": 208,
+  "m14": 12,
+  "m7": 5,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   13
+  ],
+  "line": 12039,
+  "src": "chain"
+ },
+ {
+  "key": "עשר",
+  "hebrew": "עַשֵּׂר",
+  "G": 570,
+  "m14": 10,
+  "m7": 3,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   5,
+   19
+  ],
+  "line": 12070,
+  "src": "chain"
+ },
+ {
+  "key": "שמטה",
+  "hebrew": "שְׁמִטָּה",
+  "G": 354,
+  "m14": 4,
+  "m7": 4,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   59
+  ],
+  "line": 12106,
+  "src": "chain"
+ },
+ {
+  "key": "שבע",
+  "hebrew": "שֶׁבַע",
+  "G": 300,
+  "m14": 6,
+  "m7": 6,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   5,
+   5
+  ],
+  "line": 12108,
+  "src": "gloss",
+  "stated": 300,
+  "computed": 372
+ },
+ {
+  "key": "שנים",
+  "hebrew": "שָׁנִים",
+  "G": 300,
+  "m14": 6,
+  "m7": 6,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   5,
+   5
+  ],
+  "line": 12108,
+  "src": "gloss",
+  "stated": 300,
+  "computed": 400
+ },
+ {
+  "key": "עבד",
+  "hebrew": "עֶבֶד",
+  "G": 76,
+  "m14": 6,
+  "m7": 6,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   19
+  ],
+  "line": 12145,
+  "src": "chain"
+ },
+ {
+  "key": "עולם",
+  "hebrew": "עוֹלָם",
+  "G": 70,
+  "m14": 0,
+  "m7": 0,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   7
+  ],
+  "line": 12147,
+  "src": "gloss",
+  "stated": 70,
+  "computed": 146
+ },
+ {
+  "key": "פתח תפתח",
+  "hebrew": "פָתֹחַ תִּפְתַּח",
+  "G": 1376,
+  "m14": 4,
+  "m7": 4,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   43
+  ],
+  "line": 12178,
+  "src": "chain"
+ },
+ {
+  "key": "פסח",
+  "hebrew": "פֶּסַח",
+  "G": 148,
+  "m14": 8,
+  "m7": 1,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   37
+  ],
+  "line": 12213,
+  "src": "chain"
+ },
+ {
+  "key": "האביב",
+  "hebrew": "הָאָבִיב",
+  "G": 20,
+  "m14": 6,
+  "m7": 6,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   5
+  ],
+  "line": 12223,
+  "src": "chain"
+ },
+ {
+  "key": "שבעות",
+  "hebrew": "שָׁבֻעוֹת",
+  "G": 778,
+  "m14": 8,
+  "m7": 1,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   389
+  ],
+  "line": 12252,
+  "src": "chain"
+ },
+ {
+  "key": "סכות",
+  "hebrew": "סֻכּוֹת",
+  "G": 486,
+  "m14": 10,
+  "m7": 3,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   3,
+   3,
+   3,
+   3
+  ],
+  "line": 12288,
+  "src": "chain"
+ },
+ {
+  "key": "ירבה",
+  "hebrew": "יַרְבֶּה",
+  "G": 217,
+  "m14": 7,
+  "m7": 0,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   7,
+   31
+  ],
+  "line": 12376,
+  "src": "chain"
+ },
+ {
+  "key": "משנה",
+  "hebrew": "מִשְׁנֵה",
+  "G": 395,
+  "m14": 3,
+  "m7": 3,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   5,
+   79
+  ],
+  "line": 12427,
+  "src": "chain"
+ },
+ {
+  "key": "התורה",
+  "hebrew": "הַתּוֹרָה",
+  "G": 616,
+  "m14": 0,
+  "m7": 0,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   7,
+   11
+  ],
+  "line": 12428,
+  "src": "chain"
+ },
+ {
+  "key": "מקרבך",
+  "hebrew": "מִקִּרְבְּךָ",
+  "G": 362,
+  "m14": 12,
+  "m7": 5,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   181
+  ],
+  "line": 12472,
+  "src": "chain"
+ },
+ {
+  "key": "מאחיך",
+  "hebrew": "מֵאַחֶיךָ",
+  "G": 79,
+  "m14": 9,
+  "m7": 2,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   79
+  ],
+  "line": 12473,
+  "src": "chain"
+ },
+ {
+  "key": "כמני",
+  "hebrew": "כָּמֹנִי",
+  "G": 120,
+  "m14": 8,
+  "m7": 1,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   3,
+   5
+  ],
+  "line": 12474,
+  "src": "chain"
+ },
+ {
+  "key": "יקים",
+  "hebrew": "יָקִים",
+  "G": 160,
+  "m14": 6,
+  "m7": 6,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   5
+  ],
+  "line": 12475,
+  "src": "chain"
+ },
+ {
+  "key": "לך",
+  "hebrew": "לְךָ",
+  "G": 50,
+  "m14": 8,
+  "m7": 1,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   5
+  ],
+  "line": 12476,
+  "src": "chain"
+ },
+ {
+  "key": "אלהיך",
+  "hebrew": "אֱלֹהֶיךָ",
+  "G": 66,
+  "m14": 10,
+  "m7": 3,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   11
+  ],
+  "line": 12478,
+  "src": "chain"
+ },
+ {
+  "key": "אליו",
+  "hebrew": "אֵלָיו",
+  "G": 47,
+  "m14": 5,
+  "m7": 5,
+  "dr": 2,
+  "prime": true,
+  "factors": [
+   47
+  ],
+  "line": 12479,
+  "src": "chain"
+ },
+ {
+  "key": "תשמעון",
+  "hebrew": "תִּשְׁמָעוּן",
+  "G": 866,
+  "m14": 12,
+  "m7": 5,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   433
+  ],
+  "line": 12480,
+  "src": "chain"
+ },
+ {
+  "key": "כמוך",
+  "hebrew": "כָּמוֹךָ",
+  "G": 86,
+  "m14": 2,
+  "m7": 2,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   43
+  ],
+  "line": 12543,
+  "src": "chain"
+ },
+ {
+  "key": "ערי מקלט",
+  "hebrew": "עָרֵי מִקְלָט",
+  "G": 499,
+  "m14": 9,
+  "m7": 2,
+  "dr": 4,
+  "prime": true,
+  "factors": [
+   499
+  ],
+  "line": 12575,
+  "src": "chain"
+ },
+ {
+  "key": "גבול",
+  "hebrew": "גְּבוּל",
+  "G": 41,
+  "m14": 13,
+  "m7": 6,
+  "dr": 5,
+  "prime": true,
+  "factors": [
+   41
+  ],
+  "line": 12609,
+  "src": "chain"
+ },
+ {
+  "key": "לא תירא",
+  "hebrew": "לֹא תִירָא",
+  "G": 642,
+  "m14": 12,
+  "m7": 5,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   107
+  ],
+  "line": 12646,
+  "src": "chain"
+ },
+ {
+  "key": "עגלה",
+  "hebrew": "עֶגְלָה",
+  "G": 108,
+  "m14": 10,
+  "m7": 3,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   3,
+   3
+  ],
+  "line": 12723,
+  "src": "chain"
+ },
+ {
+  "key": "ערפו",
+  "hebrew": "עָרְפוּ",
+  "G": 356,
+  "m14": 6,
+  "m7": 6,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   89
+  ],
+  "line": 12730,
+  "src": "chain"
+ },
+ {
+  "key": "תלוי",
+  "hebrew": "תָּלוּי",
+  "G": 446,
+  "m14": 12,
+  "m7": 5,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   223
+  ],
+  "line": 12768,
+  "src": "chain"
+ },
+ {
+  "key": "קללת",
+  "hebrew": "קִלְלַת",
+  "G": 560,
+  "m14": 0,
+  "m7": 0,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   5,
+   7
+  ],
+  "line": 12774,
+  "src": "chain"
+ },
+ {
+  "key": "קללת אלהים תלוי",
+  "hebrew": "קִלְלַת אֱלֹהִים תָּלוּי",
+  "G": 1092,
+  "m14": 0,
+  "m7": 0,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   7,
+   13
+  ],
+  "line": 12783,
+  "src": "chain"
+ },
+ {
+  "key": "חמר",
+  "hebrew": "חֲמֹר",
+  "G": 248,
+  "m14": 10,
+  "m7": 3,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   31
+  ],
+  "line": 12838,
+  "src": "chain"
+ },
+ {
+  "key": "שעטנז",
+  "hebrew": "שַׁעַטְנֵז",
+  "G": 436,
+  "m14": 2,
+  "m7": 2,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   109
+  ],
+  "line": 12870,
+  "src": "chain"
+ },
+ {
+  "key": "אדמי",
+  "hebrew": "אֲדֹמִי",
+  "G": 55,
+  "m14": 13,
+  "m7": 6,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   5,
+   11
+  ],
+  "line": 12905,
+  "src": "chain"
+ },
+ {
+  "key": "מצרי",
+  "hebrew": "מִצְרִי",
+  "G": 340,
+  "m14": 4,
+  "m7": 4,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   5,
+   17
+  ],
+  "line": 12906,
+  "src": "chain"
+ },
+ {
+  "key": "ערות",
+  "hebrew": "עֶרְוַת",
+  "G": 676,
+  "m14": 4,
+  "m7": 4,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   13,
+   13
+  ],
+  "line": 12952,
+  "src": "chain"
+ },
+ {
+  "key": "תחסם",
+  "hebrew": "תַחְסֹם",
+  "G": 508,
+  "m14": 4,
+  "m7": 4,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   127
+  ],
+  "line": 13007,
+  "src": "chain"
+ },
+ {
+  "key": "שור",
+  "hebrew": "שׁוֹר",
+  "G": 506,
+  "m14": 2,
+  "m7": 2,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   11,
+   23
+  ],
+  "line": 13008,
+  "src": "chain"
+ },
+ {
+  "key": "בדישו",
+  "hebrew": "בְּדִישׁוֹ",
+  "G": 322,
+  "m14": 0,
+  "m7": 0,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   7,
+   23
+  ],
+  "line": 13009,
+  "src": "chain"
+ },
+ {
+  "key": "יבמה",
+  "hebrew": "יִבְּמָהּ",
+  "G": 57,
+  "m14": 1,
+  "m7": 1,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   19
+  ],
+  "line": 13048,
+  "src": "chain"
+ },
+ {
+  "key": "חלץ",
+  "hebrew": "חָלַץ",
+  "G": 128,
+  "m14": 2,
+  "m7": 2,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "line": 13052,
+  "src": "chain"
+ },
+ {
+  "key": "הנעל",
+  "hebrew": "הַנָּעַל",
+  "G": 155,
+  "m14": 1,
+  "m7": 1,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   5,
+   31
+  ],
+  "line": 13053,
+  "src": "chain"
+ },
+ {
+  "key": "אבן",
+  "hebrew": "אֶבֶן",
+  "G": 53,
+  "m14": 11,
+  "m7": 4,
+  "dr": 8,
+  "prime": true,
+  "factors": [
+   53
+  ],
+  "line": 13102,
+  "src": "chain"
+ },
+ {
+  "key": "גדולה",
+  "hebrew": "גְּדוֹלָה",
+  "G": 48,
+  "m14": 6,
+  "m7": 6,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   3
+  ],
+  "line": 13106,
+  "src": "chain"
+ },
+ {
+  "key": "קטנה",
+  "hebrew": "קְטַנָּה",
+  "G": 164,
+  "m14": 10,
+  "m7": 3,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   41
+  ],
+  "line": 13107,
+  "src": "chain"
+ },
+ {
+  "key": "ארמי",
+  "hebrew": "אֲרַמִּי",
+  "G": 251,
+  "m14": 13,
+  "m7": 6,
+  "dr": 8,
+  "prime": true,
+  "factors": [
+   251
+  ],
+  "line": 13182,
+  "src": "chain"
+ },
+ {
+  "key": "אבד",
+  "hebrew": "אֹבֵד",
+  "G": 7,
+  "m14": 7,
+  "m7": 0,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   7
+  ],
+  "line": 13183,
+  "src": "chain"
+ },
+ {
+  "key": "אבי",
+  "hebrew": "אָבִי",
+  "G": 13,
+  "m14": 13,
+  "m7": 6,
+  "dr": 4,
+  "prime": true,
+  "factors": [
+   13
+  ],
+  "line": 13184,
+  "src": "chain"
+ },
+ {
+  "key": "אבד אבי",
+  "hebrew": "אֹבֵד אָבִי",
+  "G": 251,
+  "m14": 13,
+  "m7": 6,
+  "dr": 8,
+  "prime": true,
+  "factors": [
+   251
+  ],
+  "line": 13185,
+  "src": "sum"
+ },
+ {
+  "key": "בכורים",
+  "hebrew": "בִּכּוּרִים",
+  "G": 278,
+  "m14": 12,
+  "m7": 5,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   139
+  ],
+  "line": 13222,
+  "src": "chain"
+ },
+ {
+  "key": "תקומה",
+  "hebrew": "תקומה",
+  "G": 400,
+  "m14": 8,
+  "m7": 1,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   5,
+   5
+  ],
+  "line": 13224,
+  "src": "gloss",
+  "stated": 400,
+  "computed": 551
+ },
+ {
+  "key": "סגלה",
+  "hebrew": "סְגֻלָּה",
+  "G": 98,
+  "m14": 0,
+  "m7": 0,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   7,
+   7
+  ],
+  "line": 13265,
+  "src": "chain"
+ },
+ {
+  "key": "ארור",
+  "hebrew": "אָרוּר",
+  "G": 407,
+  "m14": 1,
+  "m7": 1,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   11,
+   37
+  ],
+  "line": 13307,
+  "src": "chain"
+ },
+ {
+  "key": "ברכה",
+  "hebrew": "בְּרָכָה",
+  "G": 227,
+  "m14": 3,
+  "m7": 3,
+  "dr": 2,
+  "prime": true,
+  "factors": [
+   227
+  ],
+  "line": 13363,
+  "src": "chain"
+ },
+ {
+  "key": "קללה",
+  "hebrew": "קְלָלָה",
+  "G": 165,
+  "m14": 11,
+  "m7": 4,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   5,
+   11
+  ],
+  "line": 13409,
+  "src": "chain"
+ },
+ {
+  "key": "הנסתרת",
+  "hebrew": "הַנִּסְתָּרֹת",
+  "G": 1115,
+  "m14": 9,
+  "m7": 2,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   5,
+   223
+  ],
+  "line": 13466,
+  "src": "chain"
+ },
+ {
+  "key": "הנגלת",
+  "hebrew": "הַנִּגְלֹת",
+  "G": 488,
+  "m14": 12,
+  "m7": 5,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   61
+  ],
+  "line": 13467,
+  "src": "chain"
+ },
+ {
+  "key": "תשובה",
+  "hebrew": "תְּשׁוּבָה",
+  "G": 713,
+  "m14": 13,
+  "m7": 6,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   23,
+   31
+  ],
+  "line": 13514,
+  "src": "chain"
+ },
+ {
+  "key": "בפיך ובלבבך",
+  "hebrew": "בְּפִיךָ וּבִלְבָבְךָ",
+  "G": 112,
+  "m14": 0,
+  "m7": 0,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   7
+  ],
+  "line": 13574,
+  "src": "sum"
+ },
+ {
+  "key": "חזקו",
+  "hebrew": "חִזְקוּ",
+  "G": 121,
+  "m14": 9,
+  "m7": 2,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   11,
+   11
+  ],
+  "line": 13682,
+  "src": "chain"
+ },
+ {
+  "key": "ואמצו",
+  "hebrew": "וְאִמְצוּ",
+  "G": 143,
+  "m14": 3,
+  "m7": 3,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   11,
+   13
+  ],
+  "line": 13683,
+  "src": "chain"
+ },
+ {
+  "key": "חזקו ואמצו",
+  "hebrew": "חִזְקוּ וְאִמְצוּ",
+  "G": 121,
+  "m14": 9,
+  "m7": 2,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   11,
+   11
+  ],
+  "line": 13684,
+  "src": "sum"
+ },
+ {
+  "key": "האזינו",
+  "hebrew": "הַאֲזִינוּ",
+  "G": 79,
+  "m14": 9,
+  "m7": 2,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   79
+  ],
+  "line": 13743,
+  "src": "chain"
+ },
+ {
+  "key": "השמים",
+  "hebrew": "הַשָּׁמַיִם",
+  "G": 395,
+  "m14": 3,
+  "m7": 3,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   5,
+   79
+  ],
+  "line": 13744,
+  "src": "chain"
+ },
+ {
+  "key": "האזינו השמים",
+  "hebrew": "הַאֲזִינוּ הַשָּׁמַיִם",
+  "G": 79,
+  "m14": 9,
+  "m7": 2,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   79
+  ],
+  "line": 13745,
+  "src": "sum"
+ },
+ {
+  "key": "צור",
+  "hebrew": "צוּר",
+  "G": 296,
+  "m14": 2,
+  "m7": 2,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   37
+  ],
+  "line": 13789,
+  "src": "chain"
+ },
+ {
+  "key": "חלק",
+  "hebrew": "חֵלֶק",
+  "G": 138,
+  "m14": 12,
+  "m7": 5,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   23
+  ],
+  "line": 13839,
+  "src": "chain"
+ },
+ {
+  "key": "עמו",
+  "hebrew": "עַמּוֹ",
+  "G": 116,
+  "m14": 4,
+  "m7": 4,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   29
+  ],
+  "line": 13841,
+  "src": "chain"
+ },
+ {
+  "key": "יהוה עמו",
+  "hebrew": "יְהוָה עַמּוֹ",
+  "G": 138,
+  "m14": 12,
+  "m7": 5,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   23
+  ],
+  "line": 13842,
+  "src": "sum"
+ },
+ {
+  "key": "כאישון",
+  "hebrew": "כְּאִישׁוֹן",
+  "G": 387,
+  "m14": 9,
+  "m7": 2,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   3,
+   3,
+   43
+  ],
+  "line": 13887,
+  "src": "chain"
+ },
+ {
+  "key": "עינו",
+  "hebrew": "עֵינוֹ",
+  "G": 136,
+  "m14": 10,
+  "m7": 3,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   17
+  ],
+  "line": 13888,
+  "src": "chain"
+ },
+ {
+  "key": "כאישון עינו",
+  "hebrew": "כְּאִישׁוֹן עֵינוֹ",
+  "G": 387,
+  "m14": 9,
+  "m7": 2,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   3,
+   3,
+   43
+  ],
+  "line": 13889,
+  "src": "sum"
+ },
+ {
+  "key": "אני",
+  "hebrew": "אֲנִי",
+  "G": 61,
+  "m14": 5,
+  "m7": 5,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   61
+  ],
+  "line": 13931,
+  "src": "chain"
+ },
+ {
+  "key": "הוא",
+  "hebrew": "הוּא",
+  "G": 12,
+  "m14": 12,
+  "m7": 5,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3
+  ],
+  "line": 13933,
+  "src": "chain"
+ },
+ {
+  "key": "אני הוא",
+  "hebrew": "אֲנִי הוּא",
+  "G": 61,
+  "m14": 5,
+  "m7": 5,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   61
+  ],
+  "line": 13934,
+  "src": "sum"
+ },
+ {
+  "key": "סנה",
+  "hebrew": "סְנֶה",
+  "G": 115,
+  "m14": 3,
+  "m7": 3,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   5,
+   23
+  ],
+  "line": 14012,
+  "src": "chain"
+ },
+ {
+  "key": "מואב",
+  "hebrew": "מוֹאָב",
+  "G": 49,
+  "m14": 7,
+  "m7": 0,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   7,
+   7
+  ],
+  "line": 14051,
+  "src": "chain"
+ },
+ {
+  "key": "נביא",
+  "hebrew": "נָבִיא",
+  "G": 63,
+  "m14": 7,
+  "m7": 0,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   3,
+   3,
+   7
+  ],
+  "line": 14108,
+  "src": "chain"
+ },
+ {
+  "key": "דברים",
+  "hebrew": "דְּבָרִים",
+  "G": 256,
+  "m14": 4,
+  "m7": 4,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2
+  ],
+  "line": 14139,
+  "src": "chain"
+ },
+ {
+  "key": "יהושע",
+  "hebrew": "יְהוֹשֻׁעַ",
+  "G": 391,
+  "m14": 13,
+  "m7": 6,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   17,
+   23
+  ],
+  "line": 14216,
+  "src": "chain"
+ },
+ {
+  "key": "חזק",
+  "hebrew": "חֲזַק",
+  "G": 115,
+  "m14": 3,
+  "m7": 3,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   5,
+   23
+  ],
+  "line": 14287,
+  "src": "chain"
+ },
+ {
+  "key": "ואמץ",
+  "hebrew": "וֶאֱמָץ",
+  "G": 137,
+  "m14": 11,
+  "m7": 4,
+  "dr": 2,
+  "prime": true,
+  "factors": [
+   137
+  ],
+  "line": 14288,
+  "src": "chain"
+ },
+ {
+  "key": "חזק ואמץ",
+  "hebrew": "חֲזַק וֶאֱמָץ",
+  "G": 252,
+  "m14": 0,
+  "m7": 0,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   3,
+   7
+  ],
+  "line": 14289,
+  "src": "sum"
+ },
+ {
+  "key": "תקות",
+  "hebrew": "תִּקְוַת",
+  "G": 906,
+  "m14": 10,
+  "m7": 3,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   151
+  ],
+  "line": 14355,
+  "src": "chain"
+ },
+ {
+  "key": "חוט",
+  "hebrew": "חוּט",
+  "G": 23,
+  "m14": 9,
+  "m7": 2,
+  "dr": 5,
+  "prime": true,
+  "factors": [
+   23
+  ],
+  "line": 14356,
+  "src": "chain"
+ },
+ {
+  "key": "השני",
+  "hebrew": "הַשָּׁנִי",
+  "G": 365,
+  "m14": 1,
+  "m7": 1,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   5,
+   73
+  ],
+  "line": 14357,
+  "src": "chain"
+ },
+ {
+  "key": "חוט השני",
+  "hebrew": "חוּט הַשָּׁנִי",
+  "G": 906,
+  "m14": 10,
+  "m7": 3,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   151
+  ],
+  "line": 14358,
+  "src": "sum"
+ },
+ {
+  "key": "ירדן",
+  "hebrew": "יַרְדֵּן",
+  "G": 264,
+  "m14": 12,
+  "m7": 5,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   3,
+   11
+  ],
+  "line": 14421,
+  "src": "chain"
+ },
+ {
+  "key": "שרצבא יהוה",
+  "hebrew": "שַׂר־צְבָא יְהוָה",
+  "G": 619,
+  "m14": 3,
+  "m7": 3,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   619
+  ],
+  "line": 14549,
+  "src": "chain"
+ },
+ {
+  "key": "שלנעלך",
+  "hebrew": "שַׁל־נַעַלְךָ",
+  "G": 490,
+  "m14": 0,
+  "m7": 0,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   7,
+   7
+  ],
+  "line": 14558,
+  "src": "chain"
+ },
+ {
+  "key": "יריחו",
+  "hebrew": "יְרִיחוֹ",
+  "G": 234,
+  "m14": 10,
+  "m7": 3,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   3,
+   13
+  ],
+  "line": 14640,
+  "src": "chain"
+ },
+ {
+  "key": "חרם",
+  "hebrew": "חֵרֶם",
+  "G": 248,
+  "m14": 10,
+  "m7": 3,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   31
+  ],
+  "line": 14752,
+  "src": "chain"
+ },
+ {
+  "key": "מעל",
+  "hebrew": "מַעַל",
+  "G": 140,
+  "m14": 0,
+  "m7": 0,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   5,
+   7
+  ],
+  "line": 14756,
+  "src": "chain"
+ },
+ {
+  "key": "עכן",
+  "hebrew": "עָכָן",
+  "G": 140,
+  "m14": 0,
+  "m7": 0,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   5,
+   7
+  ],
+  "line": 14783,
+  "src": "chain",
+  "stated": 170,
+  "computed": 140
+ },
+ {
+  "key": "עמק",
+  "hebrew": "עֵמֶק",
+  "G": 210,
+  "m14": 0,
+  "m7": 0,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   5,
+   7
+  ],
+  "line": 14813,
+  "src": "chain"
+ },
+ {
+  "key": "עכור",
+  "hebrew": "עָכוֹר",
+  "G": 296,
+  "m14": 2,
+  "m7": 2,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   37
+  ],
+  "line": 14814,
+  "src": "chain"
+ },
+ {
+  "key": "עמק עכור",
+  "hebrew": "עֵמֶק עָכוֹר",
+  "G": 210,
+  "m14": 0,
+  "m7": 0,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   5,
+   7
+  ],
+  "line": 14815,
+  "src": "sum"
+ },
+ {
+  "key": "ארב",
+  "hebrew": "אֹרֵב",
+  "G": 203,
+  "m14": 7,
+  "m7": 0,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   7,
+   29
+  ],
+  "line": 14861,
+  "src": "chain"
+ },
+ {
+  "key": "עי",
+  "hebrew": "עַי",
+  "G": 80,
+  "m14": 10,
+  "m7": 3,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   5
+  ],
+  "line": 14866,
+  "src": "chain"
+ },
+ {
+  "key": "האבנים",
+  "hebrew": "הָאֲבָנִים",
+  "G": 108,
+  "m14": 10,
+  "m7": 3,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   3,
+   3
+  ],
+  "line": 14902,
+  "src": "chain"
+ },
+ {
+  "key": "משנה תורת",
+  "hebrew": "מִשְׁנֵה תּוֹרַת",
+  "G": 395,
+  "m14": 3,
+  "m7": 3,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   5,
+   79
+  ],
+  "line": 14903,
+  "src": "chain"
+ },
+ {
+  "key": "שמש",
+  "hebrew": "שֶׁמֶשׁ",
+  "G": 640,
+  "m14": 10,
+  "m7": 3,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   2,
+   5
+  ],
+  "line": 15016,
+  "src": "chain"
+ },
+ {
+  "key": "בגבעון",
+  "hebrew": "בְּגִבְעוֹן",
+  "G": 133,
+  "m14": 7,
+  "m7": 0,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   7,
+   19
+  ],
+  "line": 15017,
+  "src": "chain"
+ },
+ {
+  "key": "דום",
+  "hebrew": "דּוֹם",
+  "G": 50,
+  "m14": 8,
+  "m7": 1,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   5
+  ],
+  "line": 15018,
+  "src": "chain"
+ },
+ {
+  "key": "וירח",
+  "hebrew": "וְיָרֵחַ",
+  "G": 224,
+  "m14": 0,
+  "m7": 0,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   7
+  ],
+  "line": 15019,
+  "src": "chain"
+ },
+ {
+  "key": "בעמק",
+  "hebrew": "בְּעֵמֶק",
+  "G": 212,
+  "m14": 2,
+  "m7": 2,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   53
+  ],
+  "line": 15020,
+  "src": "chain"
+ },
+ {
+  "key": "אילון",
+  "hebrew": "אַיָּלוֹן",
+  "G": 97,
+  "m14": 13,
+  "m7": 6,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   97
+  ],
+  "line": 15021,
+  "src": "chain"
+ },
+ {
+  "key": "המלכים",
+  "hebrew": "הַמְּלָכִים",
+  "G": 748,
+  "m14": 6,
+  "m7": 6,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   11,
+   17
+  ],
+  "line": 15073,
+  "src": "gloss",
+  "stated": 748,
+  "computed": 145
+ },
+ {
+  "key": "חצור",
+  "hebrew": "חָצוֹר",
+  "G": 304,
+  "m14": 10,
+  "m7": 3,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   19
+  ],
+  "line": 15167,
+  "src": "chain"
+ },
+ {
+  "key": "יבין",
+  "hebrew": "יָבִין",
+  "G": 72,
+  "m14": 2,
+  "m7": 2,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   3,
+   3
+  ],
+  "line": 15168,
+  "src": "chain"
+ },
+ {
+  "key": "סיחון",
+  "hebrew": "סִיחוֹן",
+  "G": 134,
+  "m14": 8,
+  "m7": 1,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   67
+  ],
+  "line": 15213,
+  "src": "chain"
+ },
+ {
+  "key": "עוג",
+  "hebrew": "עוֹג",
+  "G": 79,
+  "m14": 9,
+  "m7": 2,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   79
+  ],
+  "line": 15214,
+  "src": "chain"
+ },
+ {
+  "key": "סיחון עוג",
+  "hebrew": "סִיחוֹן עוֹג",
+  "G": 134,
+  "m14": 8,
+  "m7": 1,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   67
+  ],
+  "line": 15215,
+  "src": "sum"
+ },
+ {
+  "key": "נשארה",
+  "hebrew": "נִשְׁאֲרָה",
+  "G": 556,
+  "m14": 10,
+  "m7": 3,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   139
+  ],
+  "line": 15332,
+  "src": "chain"
+ },
+ {
+  "key": "הורישו",
+  "hebrew": "הוֹרִישׁוּ",
+  "G": 527,
+  "m14": 9,
+  "m7": 2,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   17,
+   31
+  ],
+  "line": 15379,
+  "src": "chain"
+ },
+ {
+  "key": "מלאתי",
+  "hebrew": "מִלֵּאתִי",
+  "G": 481,
+  "m14": 5,
+  "m7": 5,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   13,
+   37
+  ],
+  "line": 15430,
+  "src": "chain"
+ },
+ {
+  "key": "גלת",
+  "hebrew": "גֻּלֹּת",
+  "G": 433,
+  "m14": 13,
+  "m7": 6,
+  "dr": 1,
+  "prime": true,
+  "factors": [
+   433
+  ],
+  "line": 15482,
+  "src": "chain"
+ },
+ {
+  "key": "גזר",
+  "hebrew": "גֶּזֶר",
+  "G": 210,
+  "m14": 0,
+  "m7": 0,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   5,
+   7
+  ],
+  "line": 15529,
+  "src": "chain"
+ },
+ {
+  "key": "רכב ברזל",
+  "hebrew": "רֶכֶב בַּרְזֶל",
+  "G": 461,
+  "m14": 13,
+  "m7": 6,
+  "dr": 2,
+  "prime": true,
+  "factors": [
+   461
+  ],
+  "line": 15651,
+  "src": "chain"
+ },
+ {
+  "key": "שבעה",
+  "hebrew": "שִׁבְעָה",
+  "G": 377,
+  "m14": 13,
+  "m7": 6,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   13,
+   29
+  ],
+  "line": 15719,
+  "src": "chain"
+ },
+ {
+  "key": "גורל",
+  "hebrew": "גּוֹרָל",
+  "G": 239,
+  "m14": 1,
+  "m7": 1,
+  "dr": 5,
+  "prime": true,
+  "factors": [
+   239
+  ],
+  "line": 15749,
+  "src": "chain"
+ },
+ {
+  "key": "שמעון",
+  "hebrew": "שִׁמְעוֹן",
+  "G": 466,
+  "m14": 4,
+  "m7": 4,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   233
+  ],
+  "line": 15844,
+  "src": "chain"
+ },
+ {
+  "key": "זבולן",
+  "hebrew": "זְבוּלֻן",
+  "G": 95,
+  "m14": 11,
+  "m7": 4,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   5,
+   19
+  ],
+  "line": 15867,
+  "src": "chain"
+ },
+ {
+  "key": "תמנת",
+  "hebrew": "תִּמְנַת",
+  "G": 890,
+  "m14": 8,
+  "m7": 1,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   89
+  ],
+  "line": 15890,
+  "src": "chain"
+ },
+ {
+  "key": "סרח",
+  "hebrew": "סֶרַח",
+  "G": 268,
+  "m14": 2,
+  "m7": 2,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   67
+  ],
+  "line": 15891,
+  "src": "chain"
+ },
+ {
+  "key": "תמנת סרח",
+  "hebrew": "תִּמְנַת סֶרַח",
+  "G": 1158,
+  "m14": 10,
+  "m7": 3,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   193
+  ],
+  "line": 15892,
+  "src": "sum"
+ },
+ {
+  "key": "מקלט",
+  "hebrew": "מִקְלָט",
+  "G": 179,
+  "m14": 11,
+  "m7": 4,
+  "dr": 8,
+  "prime": true,
+  "factors": [
+   179
+  ],
+  "line": 15935,
+  "src": "chain"
+ },
+ {
+  "key": "ארבעים",
+  "hebrew": "אַרְבָּעִים",
+  "G": 323,
+  "m14": 1,
+  "m7": 1,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   17,
+   19
+  ],
+  "line": 15978,
+  "src": "chain"
+ },
+ {
+  "key": "שמנה",
+  "hebrew": "שְׁמֹנֶה",
+  "G": 395,
+  "m14": 3,
+  "m7": 3,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   5,
+   79
+  ],
+  "line": 15979,
+  "src": "chain"
+ },
+ {
+  "key": "ארבעים שמנה",
+  "hebrew": "אַרְבָּעִים שְׁמֹנֶה",
+  "G": 718,
+  "m14": 4,
+  "m7": 4,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   359
+  ],
+  "line": 15980,
+  "src": "sum"
+ },
+ {
+  "key": "לאנפל",
+  "hebrew": "לֹא־נָפַל",
+  "G": 191,
+  "m14": 9,
+  "m7": 2,
+  "dr": 2,
+  "prime": true,
+  "factors": [
+   191
+  ],
+  "line": 16009,
+  "src": "chain"
+ },
+ {
+  "key": "דבר",
+  "hebrew": "דָּבָר",
+  "G": 206,
+  "m14": 10,
+  "m7": 3,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   103
+  ],
+  "line": 16010,
+  "src": "chain"
+ },
+ {
+  "key": "הכל בא",
+  "hebrew": "הַכֹּל בָּא",
+  "G": 58,
+  "m14": 2,
+  "m7": 2,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   29
+  ],
+  "line": 16011,
+  "src": "chain"
+ },
+ {
+  "key": "עד",
+  "hebrew": "עֵד",
+  "G": 74,
+  "m14": 4,
+  "m7": 4,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   37
+  ],
+  "line": 16063,
+  "src": "chain"
+ },
+ {
+  "key": "בינתינו",
+  "hebrew": "בֵּינֹתֵינוּ",
+  "G": 528,
+  "m14": 10,
+  "m7": 3,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   3,
+   11
+  ],
+  "line": 16095,
+  "src": "chain"
+ },
+ {
+  "key": "כי יהוה האלהים",
+  "hebrew": "כִּי יְהוָה הָאֱלֹהִים",
+  "G": 147,
+  "m14": 7,
+  "m7": 0,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   7,
+   7
+  ],
+  "line": 16096,
+  "src": "chain"
+ },
+ {
+  "key": "לבלתיבא",
+  "hebrew": "לְבִלְתִּי־בֹא",
+  "G": 475,
+  "m14": 13,
+  "m7": 6,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   5,
+   5,
+   19
+  ],
+  "line": 16122,
+  "src": "chain"
+ },
+ {
+  "key": "בגוים",
+  "hebrew": "בַּגּוֹיִם",
+  "G": 61,
+  "m14": 5,
+  "m7": 5,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   61
+  ],
+  "line": 16123,
+  "src": "chain"
+ },
+ {
+  "key": "הנשארים",
+  "hebrew": "הַנִּשְׁאָרִים",
+  "G": 606,
+  "m14": 4,
+  "m7": 4,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   101
+  ],
+  "line": 16124,
+  "src": "chain"
+ },
+ {
+  "key": "מכם",
+  "hebrew": "מִכֶּם",
+  "G": 100,
+  "m14": 2,
+  "m7": 2,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   5,
+   5
+  ],
+  "line": 16168,
+  "src": "gloss"
+ },
+ {
+  "key": "ירדף",
+  "hebrew": "יִרְדָּף",
+  "G": 294,
+  "m14": 0,
+  "m7": 0,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   7,
+   7
+  ],
+  "line": 16169,
+  "src": "chain"
+ },
+ {
+  "key": "אלף",
+  "hebrew": "אָלֶף",
+  "G": 111,
+  "m14": 13,
+  "m7": 6,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   37
+  ],
+  "line": 16170,
+  "src": "gloss"
+ },
+ {
+  "key": "ואנכי",
+  "hebrew": "וְאָנֹכִי",
+  "G": 87,
+  "m14": 3,
+  "m7": 3,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   3,
+   29
+  ],
+  "line": 16223,
+  "src": "chain"
+ },
+ {
+  "key": "וביתי",
+  "hebrew": "וּבֵיתִי",
+  "G": 428,
+  "m14": 8,
+  "m7": 1,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   107
+  ],
+  "line": 16224,
+  "src": "chain"
+ },
+ {
+  "key": "נעבד",
+  "hebrew": "נַעֲבֹד",
+  "G": 126,
+  "m14": 0,
+  "m7": 0,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   3,
+   7
+  ],
+  "line": 16225,
+  "src": "chain"
+ },
+ {
+  "key": "אתיהוה",
+  "hebrew": "אֶת־יְהוָה",
+  "G": 427,
+  "m14": 7,
+  "m7": 0,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   7,
+   61
+  ],
+  "line": 16226,
+  "src": "chain"
+ },
+ {
+  "key": "האבן",
+  "hebrew": "הָאֶבֶן",
+  "G": 58,
+  "m14": 2,
+  "m7": 2,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   29
+  ],
+  "line": 16259,
+  "src": "chain"
+ },
+ {
+  "key": "הזאת",
+  "hebrew": "הַזֹּאת",
+  "G": 413,
+  "m14": 7,
+  "m7": 0,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   7,
+   59
+  ],
+  "line": 16260,
+  "src": "chain"
+ },
+ {
+  "key": "תהיהבנו",
+  "hebrew": "תִּהְיֶה־בָּנוּ",
+  "G": 478,
+  "m14": 2,
+  "m7": 2,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   239
+  ],
+  "line": 16261,
+  "src": "chain"
+ },
+ {
+  "key": "לעדה",
+  "hebrew": "לְעֵדָה",
+  "G": 109,
+  "m14": 11,
+  "m7": 4,
+  "dr": 1,
+  "prime": true,
+  "factors": [
+   109
+  ],
+  "line": 16262,
+  "src": "chain"
+ },
+ {
+  "key": "בןמאה ועשר",
+  "hebrew": "בֶּן־מֵאָה וָעֶשֶׂר",
+  "G": 674,
+  "m14": 2,
+  "m7": 2,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   337
+  ],
+  "line": 16299,
+  "src": "chain"
+ },
+ {
+  "key": "עצמות יוסף",
+  "hebrew": "עַצְמוֹת יוֹסֵף",
+  "G": 762,
+  "m14": 6,
+  "m7": 6,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   127
+  ],
+  "line": 16330,
+  "src": "chain"
+ },
+ {
+  "key": "שפטים",
+  "hebrew": "שֹׁפְטִים",
+  "G": 439,
+  "m14": 5,
+  "m7": 5,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   439
+  ],
+  "line": 16421,
+  "src": "chain"
+ },
+ {
+  "key": "יהודה",
+  "hebrew": "יְהוּדָה",
+  "G": 30,
+  "m14": 2,
+  "m7": 2,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   5
+  ],
+  "line": 16459,
+  "src": "chain"
+ },
+ {
+  "key": "יעלה",
+  "hebrew": "יַעֲלֶה",
+  "G": 115,
+  "m14": 3,
+  "m7": 3,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   5,
+   23
+  ],
+  "line": 16461,
+  "src": "chain"
+ },
+ {
+  "key": "אדניבזק",
+  "hebrew": "אֲדֹנִי־בֶזֶק",
+  "G": 65,
+  "m14": 9,
+  "m7": 2,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   5,
+   13
+  ],
+  "line": 16503,
+  "src": "chain"
+ },
+ {
+  "key": "לא",
+  "hebrew": "לֹא",
+  "G": 31,
+  "m14": 3,
+  "m7": 3,
+  "dr": 4,
+  "prime": true,
+  "factors": [
+   31
+  ],
+  "line": 16555,
+  "src": "chain"
+ },
+ {
+  "key": "הוריש",
+  "hebrew": "הוֹרִישׁ",
+  "G": 521,
+  "m14": 3,
+  "m7": 3,
+  "dr": 8,
+  "prime": true,
+  "factors": [
+   521
+  ],
+  "line": 16557,
+  "src": "chain"
+ },
+ {
+  "key": "בכים",
+  "hebrew": "בֹּכִים",
+  "G": 72,
+  "m14": 2,
+  "m7": 2,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   3,
+   3
+  ],
+  "line": 16596,
+  "src": "chain"
+ },
+ {
+  "key": "עשו",
+  "hebrew": "עָשׂוּ",
+  "G": 70,
+  "m14": 0,
+  "m7": 0,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   7
+  ],
+  "line": 16665,
+  "src": "gloss",
+  "stated": 70,
+  "computed": 376
+ },
+ {
+  "key": "עתניאל",
+  "hebrew": "עָתְנִיאֵל",
+  "G": 561,
+  "m14": 1,
+  "m7": 1,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   11,
+   17
+  ],
+  "line": 16711,
+  "src": "chain"
+ },
+ {
+  "key": "אהוד",
+  "hebrew": "אֵהוּד",
+  "G": 16,
+  "m14": 2,
+  "m7": 2,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2
+  ],
+  "line": 16755,
+  "src": "chain"
+ },
+ {
+  "key": "שמגר",
+  "hebrew": "שַׁמְגַּר",
+  "G": 543,
+  "m14": 11,
+  "m7": 4,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   181
+  ],
+  "line": 16797,
+  "src": "chain"
+ },
+ {
+  "key": "דבורה",
+  "hebrew": "דְּבוֹרָה",
+  "G": 217,
+  "m14": 7,
+  "m7": 0,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   7,
+   31
+  ],
+  "line": 16834,
+  "src": "chain"
+ },
+ {
+  "key": "ברק",
+  "hebrew": "בָּרָק",
+  "G": 302,
+  "m14": 8,
+  "m7": 1,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   151
+  ],
+  "line": 16872,
+  "src": "chain"
+ },
+ {
+  "key": "יעל",
+  "hebrew": "יָעֵל",
+  "G": 110,
+  "m14": 12,
+  "m7": 5,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   11
+  ],
+  "line": 16911,
+  "src": "chain"
+ },
+ {
+  "key": "חרף",
+  "hebrew": "חֵרֵף",
+  "G": 288,
+  "m14": 8,
+  "m7": 1,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   3,
+   3
+  ],
+  "line": 17014,
+  "src": "chain"
+ },
+ {
+  "key": "נפשו",
+  "hebrew": "נַפְשׁוֹ",
+  "G": 436,
+  "m14": 2,
+  "m7": 2,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   109
+  ],
+  "line": 17016,
+  "src": "chain"
+ },
+ {
+  "key": "גדעון",
+  "hebrew": "גִּדְעוֹן",
+  "G": 133,
+  "m14": 7,
+  "m7": 0,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   7,
+   19
+  ],
+  "line": 17188,
+  "src": "chain"
+ },
+ {
+  "key": "שער",
+  "hebrew": "שַׁעַר",
+  "G": 570,
+  "m14": 10,
+  "m7": 3,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   5,
+   19
+  ],
+  "line": 17196,
+  "src": "gloss"
+ },
+ {
+  "key": "צר",
+  "hebrew": "צַר",
+  "G": 290,
+  "m14": 10,
+  "m7": 3,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   29
+  ],
+  "line": 17197,
+  "src": "gloss"
+ },
+ {
+  "key": "שלום",
+  "hebrew": "שָׁלוֹם",
+  "G": 376,
+  "m14": 12,
+  "m7": 5,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   47
+  ],
+  "line": 17235,
+  "src": "chain"
+ },
+ {
+  "key": "יהוה שלום",
+  "hebrew": "יְהוָה שָׁלוֹם",
+  "G": 402,
+  "m14": 10,
+  "m7": 3,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   67
+  ],
+  "line": 17236,
+  "src": "chain"
+ },
+ {
+  "key": "גזה",
+  "hebrew": "גִּזָּה",
+  "G": 15,
+  "m14": 1,
+  "m7": 1,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   3,
+   5
+  ],
+  "line": 17277,
+  "src": "chain"
+ },
+ {
+  "key": "רוח",
+  "hebrew": "רוּחַ",
+  "G": 214,
+  "m14": 4,
+  "m7": 4,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   107
+  ],
+  "line": 17337,
+  "src": "gloss"
+ },
+ {
+  "key": "הקדש",
+  "hebrew": "הַקֹּדֶשׁ",
+  "G": 415,
+  "m14": 9,
+  "m7": 2,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   5,
+   83
+  ],
+  "line": 17338,
+  "src": "gloss",
+  "stated": 415,
+  "computed": 409
+ },
+ {
+  "key": "הקדש ש",
+  "hebrew": "הַקֹּדֶשׁ ש",
+  "G": 629,
+  "m14": 13,
+  "m7": 6,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   17,
+   37
+  ],
+  "line": 17339,
+  "src": "sum"
+ },
+ {
+  "key": "כלב",
+  "hebrew": "כֶּלֶב",
+  "G": 52,
+  "m14": 10,
+  "m7": 3,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   13
+  ],
+  "line": 17382,
+  "src": "chain"
+ },
+ {
+  "key": "לא אמשל",
+  "hebrew": "לֹא אֶמְשֹׁל",
+  "G": 402,
+  "m14": 10,
+  "m7": 3,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   67
+  ],
+  "line": 17438,
+  "src": "chain"
+ },
+ {
+  "key": "ימשל",
+  "hebrew": "יִמְשֹׁל",
+  "G": 380,
+  "m14": 2,
+  "m7": 2,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   5,
+   19
+  ],
+  "line": 17445,
+  "src": "gloss"
+ },
+ {
+  "key": "בכם",
+  "hebrew": "בָּכֶם",
+  "G": 82,
+  "m14": 12,
+  "m7": 5,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   41
+  ],
+  "line": 17446,
+  "src": "gloss",
+  "stated": 82,
+  "computed": 62
+ },
+ {
+  "key": "ימשל בכם",
+  "hebrew": "יִמְשֹׁל בָּכֶם",
+  "G": 488,
+  "m14": 12,
+  "m7": 5,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   61
+  ],
+  "line": 17447,
+  "src": "sum"
+ },
+ {
+  "key": "אפוד",
+  "hebrew": "אֵפוֹד",
+  "G": 85,
+  "m14": 1,
+  "m7": 1,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   5,
+   17
+  ],
+  "line": 17486,
+  "src": "chain"
+ },
+ {
+  "key": "זהב",
+  "hebrew": "זָהָב",
+  "G": 14,
+  "m14": 0,
+  "m7": 0,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   7
+  ],
+  "line": 17492,
+  "src": "chain"
+ },
+ {
+  "key": "מוקש",
+  "hebrew": "מוֹקֵשׁ",
+  "G": 446,
+  "m14": 12,
+  "m7": 5,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   223
+  ],
+  "line": 17496,
+  "src": "chain"
+ },
+ {
+  "key": "אבימלך",
+  "hebrew": "אֲבִימֶלֶךְ",
+  "G": 103,
+  "m14": 5,
+  "m7": 5,
+  "dr": 4,
+  "prime": true,
+  "factors": [
+   103
+  ],
+  "line": 17624,
+  "src": "chain"
+ },
+ {
+  "key": "פלח",
+  "hebrew": "פֶּלַח",
+  "G": 118,
+  "m14": 6,
+  "m7": 6,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   59
+  ],
+  "line": 17628,
+  "src": "chain"
+ },
+ {
+  "key": "רכב",
+  "hebrew": "רֶכֶב",
+  "G": 222,
+  "m14": 12,
+  "m7": 5,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   37
+  ],
+  "line": 17629,
+  "src": "chain"
+ },
+ {
+  "key": "פלח רכב",
+  "hebrew": "פֶּלַח רֶכֶב",
+  "G": 340,
+  "m14": 4,
+  "m7": 4,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   5,
+   17
+  ],
+  "line": 17630,
+  "src": "sum"
+ },
+ {
+  "key": "תולע",
+  "hebrew": "תּוֹלָע",
+  "G": 506,
+  "m14": 2,
+  "m7": 2,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   11,
+   23
+  ],
+  "line": 17679,
+  "src": "chain"
+ },
+ {
+  "key": "יאיר",
+  "hebrew": "יָאִיר",
+  "G": 221,
+  "m14": 11,
+  "m7": 4,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   13,
+   17
+  ],
+  "line": 17718,
+  "src": "chain"
+ },
+ {
+  "key": "אלהי פלשתים",
+  "hebrew": "אֱלֹהֵי פְלִשְׁתִּים",
+  "G": 157,
+  "m14": 3,
+  "m7": 3,
+  "dr": 4,
+  "prime": true,
+  "factors": [
+   157
+  ],
+  "line": 17786,
+  "src": "sum"
+ },
+ {
+  "key": "יפתח",
+  "hebrew": "יִפְתָּח",
+  "G": 498,
+  "m14": 8,
+  "m7": 1,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   83
+  ],
+  "line": 17844,
+  "src": "chain"
+ },
+ {
+  "key": "נדר",
+  "hebrew": "נֶדֶר",
+  "G": 254,
+  "m14": 2,
+  "m7": 2,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   127
+  ],
+  "line": 17877,
+  "src": "chain"
+ },
+ {
+  "key": "בתו",
+  "hebrew": "בִתּוֹ",
+  "G": 408,
+  "m14": 2,
+  "m7": 2,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   3,
+   17
+  ],
+  "line": 17926,
+  "src": "chain"
+ },
+ {
+  "key": "יחידה",
+  "hebrew": "יְחִידָה",
+  "G": 37,
+  "m14": 9,
+  "m7": 2,
+  "dr": 1,
+  "prime": true,
+  "factors": [
+   37
+  ],
+  "line": 17928,
+  "src": "chain"
+ },
+ {
+  "key": "שבלת",
+  "hebrew": "שִׁבֹּלֶת",
+  "G": 738,
+  "m14": 10,
+  "m7": 3,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   3,
+   41
+  ],
+  "line": 17977,
+  "src": "chain"
+ },
+ {
+  "key": "סבלת",
+  "hebrew": "סִבֹּלֶת",
+  "G": 498,
+  "m14": 8,
+  "m7": 1,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   83
+  ],
+  "line": 17978,
+  "src": "chain"
+ },
+ {
+  "key": "שמשון",
+  "hebrew": "שִׁמְשׁוֹן",
+  "G": 696,
+  "m14": 10,
+  "m7": 3,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   3,
+   29
+  ],
+  "line": 18024,
+  "src": "chain"
+ },
+ {
+  "key": "פלאי",
+  "hebrew": "פֶלִאי",
+  "G": 121,
+  "m14": 9,
+  "m7": 2,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   11,
+   11
+  ],
+  "line": 18069,
+  "src": "chain"
+ },
+ {
+  "key": "עמנואל",
+  "hebrew": "עִמָּנוּאֵל",
+  "G": 164,
+  "m14": 10,
+  "m7": 3,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   41
+  ],
+  "line": 18126,
+  "src": "gloss",
+  "stated": 164,
+  "computed": 197
+ },
+ {
+  "key": "חידה",
+  "hebrew": "חִידָה",
+  "G": 27,
+  "m14": 13,
+  "m7": 6,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   3,
+   3,
+   3
+  ],
+  "line": 18159,
+  "src": "chain"
+ },
+ {
+  "key": "שועלים",
+  "hebrew": "שׁוּעָלִים",
+  "G": 456,
+  "m14": 8,
+  "m7": 1,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   3,
+   19
+  ],
+  "line": 18199,
+  "src": "chain"
+ },
+ {
+  "key": "לחי",
+  "hebrew": "לְחִי",
+  "G": 48,
+  "m14": 6,
+  "m7": 6,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   3
+  ],
+  "line": 18232,
+  "src": "chain"
+ },
+ {
+  "key": "בלחי החמור חמור חמרתים",
+  "hebrew": "בִּלְחִי הַחֲמוֹר חֲמוֹר חֲמֹרָתָיִם",
+  "G": 1214,
+  "m14": 10,
+  "m7": 3,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   607
+  ],
+  "line": 18244,
+  "src": "chain"
+ },
+ {
+  "key": "בלחי החמור הכיתי אלף איש",
+  "hebrew": "בִּלְחִי הַחֲמוֹר הִכֵּיתִי אֶלֶף אִישׁ",
+  "G": 1159,
+  "m14": 11,
+  "m7": 4,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   19,
+   61
+  ],
+  "line": 18246,
+  "src": "chain"
+ },
+ {
+  "key": "עין הקורא",
+  "hebrew": "עֵין הַקּוֹרֵא",
+  "G": 130,
+  "m14": 4,
+  "m7": 4,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   13
+  ],
+  "line": 18291,
+  "src": "chain"
+ },
+ {
+  "key": "דלילה",
+  "hebrew": "דְּלִילָה",
+  "G": 79,
+  "m14": 9,
+  "m7": 2,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   79
+  ],
+  "line": 18386,
+  "src": "chain"
+ },
+ {
+  "key": "מסה",
+  "hebrew": "מַסָּה",
+  "G": 105,
+  "m14": 7,
+  "m7": 0,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   3,
+   5,
+   7
+  ],
+  "line": 18393,
+  "src": "chain"
+ },
+ {
+  "key": "זכרני",
+  "hebrew": "זָכְרֵנִי",
+  "G": 287,
+  "m14": 7,
+  "m7": 0,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   7,
+   41
+  ],
+  "line": 18435,
+  "src": "chain"
+ },
+ {
+  "key": "זכרני נא",
+  "hebrew": "זָכְרֵנִי נָא",
+  "G": 338,
+  "m14": 2,
+  "m7": 2,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   13,
+   13
+  ],
+  "line": 18445,
+  "src": "chain"
+ },
+ {
+  "key": "וחזקני נא",
+  "hebrew": "וְחַזְּקֵנִי נָא",
+  "G": 216,
+  "m14": 6,
+  "m7": 6,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   3
+  ],
+  "line": 18446,
+  "src": "chain"
+ },
+ {
+  "key": "אך הפעם הזה",
+  "hebrew": "אַךְ הַפַּעַם הַזֶּה",
+  "G": 238,
+  "m14": 0,
+  "m7": 0,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   7,
+   17
+  ],
+  "line": 18447,
+  "src": "chain"
+ },
+ {
+  "key": "תמות",
+  "hebrew": "תָּמוֹת",
+  "G": 846,
+  "m14": 6,
+  "m7": 6,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   3,
+   47
+  ],
+  "line": 18492,
+  "src": "chain"
+ },
+ {
+  "key": "נפשי",
+  "hebrew": "נַפְשִׁי",
+  "G": 440,
+  "m14": 6,
+  "m7": 6,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   5,
+   11
+  ],
+  "line": 18493,
+  "src": "chain"
+ },
+ {
+  "key": "תמות נפשי",
+  "hebrew": "תָּמוֹת נַפְשִׁי",
+  "G": 1286,
+  "m14": 12,
+  "m7": 5,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   643
+  ],
+  "line": 18494,
+  "src": "chain"
+ },
+ {
+  "key": "תמות נפשי עםפלשתים",
+  "hebrew": "תָּמוֹת נַפְשִׁי עִם־פְּלִשְׁתִּים",
+  "G": 2256,
+  "m14": 2,
+  "m7": 2,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   3,
+   47
+  ],
+  "line": 18501,
+  "src": "chain"
+ },
+ {
+  "key": "מיכיהו",
+  "hebrew": "מִיכָיְהוּ",
+  "G": 91,
+  "m14": 7,
+  "m7": 0,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   7,
+   13
+  ],
+  "line": 18564,
+  "src": "chain"
+ },
+ {
+  "key": "מיכה",
+  "hebrew": "מִיכָה",
+  "G": 75,
+  "m14": 5,
+  "m7": 5,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   5,
+   5
+  ],
+  "line": 18565,
+  "src": "chain"
+ },
+ {
+  "key": "כסף",
+  "hebrew": "כֶּסֶף",
+  "G": 160,
+  "m14": 6,
+  "m7": 6,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   5
+  ],
+  "line": 18573,
+  "src": "chain"
+ },
+ {
+  "key": "דן",
+  "hebrew": "דָּן",
+  "G": 54,
+  "m14": 12,
+  "m7": 5,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   3,
+   3
+  ],
+  "line": 18672,
+  "src": "chain"
+ },
+ {
+  "key": "ליש",
+  "hebrew": "לַיִשׁ",
+  "G": 340,
+  "m14": 4,
+  "m7": 4,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   5,
+   17
+  ],
+  "line": 18678,
+  "src": "chain"
+ },
+ {
+  "key": "לשם",
+  "hebrew": "לֶשֶׁם",
+  "G": 370,
+  "m14": 6,
+  "m7": 6,
+  "dr": 1,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   37
+  ],
+  "line": 18679,
+  "src": "chain"
+ },
+ {
+  "key": "גרשם",
+  "hebrew": "גֵּרְשֹׁם",
+  "G": 543,
+  "m14": 11,
+  "m7": 4,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   181
+  ],
+  "line": 18718,
+  "src": "chain"
+ },
+ {
+  "key": "משה",
+  "hebrew": "מֹשֶׁה",
+  "G": 345,
+  "m14": 9,
+  "m7": 2,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   5,
+   23
+  ],
+  "line": 18719,
+  "src": "chain"
+ },
+ {
+  "key": "יונתן",
+  "hebrew": "יוֹנָתָן",
+  "G": 516,
+  "m14": 12,
+  "m7": 5,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   3,
+   43
+  ],
+  "line": 18720,
+  "src": "chain"
+ },
+ {
+  "key": "פילגש",
+  "hebrew": "פִּילֶגֶשׁ",
+  "G": 423,
+  "m14": 3,
+  "m7": 3,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   3,
+   3,
+   47
+  ],
+  "line": 18775,
+  "src": "chain"
+ },
+ {
+  "key": "גבעה",
+  "hebrew": "גִּבְעָה",
+  "G": 80,
+  "m14": 10,
+  "m7": 3,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   5
+  ],
+  "line": 18824,
+  "src": "chain"
+ },
+ {
+  "key": "רמון",
+  "hebrew": "רִמּוֹן",
+  "G": 296,
+  "m14": 2,
+  "m7": 2,
+  "dr": 8,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   37
+  ],
+  "line": 18944,
+  "src": "chain"
+ },
+ {
+  "key": "סלע",
+  "hebrew": "סֶלַע",
+  "G": 160,
+  "m14": 6,
+  "m7": 6,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   5
+  ],
+  "line": 18945,
+  "src": "chain"
+ },
+ {
+  "key": "רמון סלע",
+  "hebrew": "רִמּוֹן סֶלַע",
+  "G": 456,
+  "m14": 8,
+  "m7": 1,
+  "dr": 6,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   2,
+   3,
+   19
+  ],
+  "line": 18946,
+  "src": "chain"
+ },
+ {
+  "key": "בימים",
+  "hebrew": "בַּיָּמִים",
+  "G": 102,
+  "m14": 4,
+  "m7": 4,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   17
+  ],
+  "line": 19073,
+  "src": "chain"
+ },
+ {
+  "key": "ההם",
+  "hebrew": "הָהֵם",
+  "G": 50,
+  "m14": 8,
+  "m7": 1,
+  "dr": 5,
+  "prime": false,
+  "factors": [
+   2,
+   5,
+   5
+  ],
+  "line": 19074,
+  "src": "chain"
+ },
+ {
+  "key": "אין",
+  "hebrew": "אֵין",
+  "G": 61,
+  "m14": 5,
+  "m7": 5,
+  "dr": 7,
+  "prime": true,
+  "factors": [
+   61
+  ],
+  "line": 19075,
+  "src": "chain"
+ },
+ {
+  "key": "מלך",
+  "hebrew": "מֶלֶךְ",
+  "G": 90,
+  "m14": 6,
+  "m7": 6,
+  "dr": 9,
+  "prime": false,
+  "factors": [
+   2,
+   3,
+   3,
+   5
+  ],
+  "line": 19076,
+  "src": "chain"
+ },
+ {
+  "key": "בישראל",
+  "hebrew": "בְּיִשְׂרָאֵל",
+  "G": 543,
+  "m14": 11,
+  "m7": 4,
+  "dr": 3,
+  "prime": false,
+  "factors": [
+   3,
+   181
+  ],
+  "line": 19077,
+  "src": "chain"
+ },
+ {
+  "key": "איש",
+  "hebrew": "אִישׁ",
+  "G": 311,
+  "m14": 3,
+  "m7": 3,
+  "dr": 5,
+  "prime": true,
+  "factors": [
+   311
+  ],
+  "line": 19078,
+  "src": "chain"
+ },
+ {
+  "key": "הישר",
+  "hebrew": "הַיָּשָׁר",
+  "G": 515,
+  "m14": 11,
+  "m7": 4,
+  "dr": 2,
+  "prime": false,
+  "factors": [
+   5,
+   103
+  ],
+  "line": 19079,
+  "src": "chain"
+ },
+ {
+  "key": "בעיניו",
+  "hebrew": "בְּעֵינָיו",
+  "G": 148,
+  "m14": 8,
+  "m7": 1,
+  "dr": 4,
+  "prime": false,
+  "factors": [
+   2,
+   2,
+   37
+  ],
+  "line": 19080,
+  "src": "chain"
+ },
+ {
+  "key": "יעשה",
+  "hebrew": "יַעֲשֶׂה",
+  "G": 385,
+  "m14": 7,
+  "m7": 0,
+  "dr": 7,
+  "prime": false,
+  "factors": [
+   5,
+   7,
+   11
+  ],
+  "line": 19081,
+  "src": "chain"
+ }
+]

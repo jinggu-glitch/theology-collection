@@ -1,0 +1,41 @@
+[
+ {
+  "case": "1839 = 逾越节×以马内利+二见证",
+  "line": 12496,
+  "word": "פסח",
+  "rule": "milui",
+  "old_value": 167,
+  "new_value": 619,
+  "total": 1839,
+  "divisor": 11,
+  "remainder": 2,
+  "decomposition_still_works": false,
+  "natural_factorization": "3 × 613"
+ },
+ {
+  "case": "258 = 人×大卫",
+  "line": 12844,
+  "word": "דוד",
+  "rule": "数字根",
+  "old_value": 43,
+  "new_value": 5,
+  "total": 258,
+  "divisor": 6,
+  "remainder": 0,
+  "decomposition_still_works": false,
+  "natural_factorization": "2 × 3 × 43"
+ },
+ {
+  "case": "1501 = 夏娃×钉十字架的耶书亚",
+  "line": 253,
+  "word": "ישוע",
+  "rule": "数字根",
+  "old_value": 79,
+  "new_value": 8,
+  "total": 1501,
+  "divisor": 19,
+  "remainder": 0,
+  "decomposition_still_works": false,
+  "natural_factorization": "19 × 79"
+ }
+]

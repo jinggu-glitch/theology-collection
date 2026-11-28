@@ -1,0 +1,51 @@
+{
+ "distinct": {
+  "numeric": 16,
+  "letter": 19,
+  "combined": 20
+ },
+ "trajectory": {
+  "创世记": {
+   "top": "神Elohim",
+   "second": "起初",
+   "christ_rank": 8,
+   "margin": 0.015313642916244374
+  },
+  "出埃及记": {
+   "top": "起初",
+   "second": "神Elohim",
+   "christ_rank": 9,
+   "margin": 0.05956482585085765
+  },
+  "利未记": {
+   "top": "起初",
+   "second": "假耶利米",
+   "christ_rank": 6,
+   "margin": 0.03223355069881939
+  },
+  "民数记": {
+   "top": "起初",
+   "second": "神Elohim",
+   "christ_rank": 7,
+   "margin": 0.0560934006466558
+  },
+  "申命记": {
+   "top": "起初",
+   "second": "神Elohim",
+   "christ_rank": 5,
+   "margin": 0.0069534206680144095
+  },
+  "约书亚记": {
+   "top": "起初",
+   "second": "神Elohim",
+   "christ_rank": 5,
+   "margin": 0.021791311683532655
+  },
+  "士师记": {
+   "top": "起初",
+   "second": "假耶利米",
+   "christ_rank": 4,
+   "margin": 0.03867343383103761
+  }
+ }
+}
