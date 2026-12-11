@@ -6,6 +6,7 @@ scripture vs Ezekiel raw text.
 import os
 _BASE = os.path.dirname(os.path.abspath(__file__))
 import csv
+import json
 import re
 import sys
 from collections import Counter
@@ -14,7 +15,8 @@ import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-SRC = r"c:\Users\danie\.trae-cn\attachments\520867b9-59bd-45c7-90a1-835ac668ddfb_53d94864-ea4d-47cd-b152-ea71c6d3dc70_底经.txt"
+from paths import SOURCE
+SRC = str(SOURCE)
 NIQ = re.compile(r"[\u0591-\u05af\u05b0-\u05bd\u05bf\u05c0-\u05c5\u05c7]")
 TOK = re.compile(r"[\u05d0-\u05ea]+")
 V = {"א": 1, "ב": 2, "ג": 3, "ד": 4, "ה": 5, "ו": 6, "ז": 7, "ח": 8, "ט": 9, "י": 10,
@@ -32,9 +34,12 @@ def gem(w):
 def main():
     lines = open(SRC, encoding="utf-8").read().split("\n")
     quote_pat = re.compile(r"原文|^\s*\d+:\d+|窄门通道译本|\[.*\]|【")
-    BOOKS = ["创世记", "出埃及记", "利未记", "民数记", "申命记"]
+    # Segment on the full canonical sequence, then keep only the five Torah books.
+    # Using only five bounds would let 申命记 run to EOF and absorb 约书亚记/士师记.
+    ALL_BOOKS = ["创世记", "出埃及记", "利未记", "民数记", "申命记", "约书亚记", "士师记"]
+    TORAH = set(ALL_BOOKS[:5])
     starts = {}; lo = 0
-    for b in BOOKS:
+    for b in ALL_BOOKS:
         for i in range(lo, len(lines)):
             if lines[i].strip().startswith(b):
                 starts[b] = i; lo = i + 1; break
@@ -44,7 +49,7 @@ def main():
     for i, ln in enumerate(lines):
         if bi < len(bounds) and i >= bounds[bi][1]:
             cur = bounds[bi][0]; bi += 1
-        if cur is None or not quote_pat.search(ln):
+        if cur not in TORAH or not quote_pat.search(ln):
             continue
         for w in TOK.findall(NIQ.sub("", ln)):
             t_seats[gem(w) % 14] += 1
@@ -71,6 +76,17 @@ def main():
     print(f"  4+8 合计: 托拉 {t48*100:.2f}% vs 以西结 {e48*100:.2f}% vs 均匀 {200/14:.2f}%")
     others_t = 1 - t48; others_e = 1 - e48
     print(f"  其余12座: 托拉均 {others_t*100/12:.2f}% vs 以西结均 {others_e*100/12:.2f}%")
+
+    json.dump({"torah_n": tn, "ezekiel_n": en,
+               "torah_seat_share": {s: t_seats[s] / tn for s in range(14)},
+               "ezekiel_seat_share": {s: ez_seats[s] / en for s in range(14)},
+               "ratio_4_8": {"torah": t48, "ezekiel": e48},
+               "ratio_range": [min(t_seats[s] / tn / (ez_seats[s] / en) for s in range(14)),
+                               max(t_seats[s] / tn / (ez_seats[s] / en) for s in range(14))],
+               "note": "托拉侧为引文原文；分段基于全部七书边界，避免申命记段延伸吞并约书亚记/士师记"},
+              open(os.path.join(_BASE, "..", "02_数据", "seat_specificity.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    print("\n  saved -> 02_数据/seat_specificity.json")
 
 
 if __name__ == "__main__":

@@ -10,7 +10,8 @@ import re
 import sys
 from collections import Counter
 
-SRC = r"c:\Users\danie\.trae-cn\attachments\520867b9-59bd-45c7-90a1-835ac668ddfb_53d94864-ea4d-47cd-b152-ea71c6d3dc70_底经.txt"
+from paths import SOURCE
+SRC = str(SOURCE)
 OUT = os.path.join(_BASE, "..", "02_数据", "full_lexicon.json")
 
 VAL = {"א": 1, "ב": 2, "ג": 3, "ד": 4, "ה": 5, "ו": 6, "ז": 7, "ח": 8, "ט": 9, "י": 10,

@@ -33,7 +33,7 @@ The whole-book figure treats the book as one text unit. The source system gives 
 4. **Seat:** m14 = G mod 14 places the value on the fourteen-seat table. m7 = G mod 7 names the cluster. Because m7 is derived from m14, a "double X" cluster is a naming convention, **not** a second independent test.
 5. **Checks:** prime/composite and factorization; mod 42 (3×14); mod 49 (7×7); joint checks +441 (truth) and +600 (deceiver).
 
-> **Note on the repository's main README.** Its gematria table follows the earlier convention (final forms 500–900). This Ezekiel edition follows the 2026-08-20 correction. The two conventions differ only for final forms; the seat method is otherwise unchanged.
+> **Correction status.** The main README now uses the same standard final-form values as this Ezekiel edition. The earlier 500–900 convention is retained only where explicitly quoted in historical source material.
 
 ### The fourteen seats
 

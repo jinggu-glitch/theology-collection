@@ -14,11 +14,15 @@ from collections import defaultdict
 
 import numpy as np
 
-sys.path.insert(0, r"c:\机器包_20260916\09_新范式\02_代码\rk_recall_da")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import rk_recall_compensation as RK
 import gloss_vocab as GV
 from analyze_center import load_clean, cos_matrix
+
+
+def _rk():
+    """Lazy load of rk_recall_compensation: only the self-reference routines need it."""
+    from paths import load_rk
+    return load_rk()
 
 OUT = os.path.join(_BASE, "..", "02_数据", "valence_algebra_run.json")
 D = len(GV.DIMS)
@@ -200,6 +204,7 @@ def pointing_map_iteration(recs):
     lo, hi = profiles.min(axis=0), profiles.max(axis=0)
     inits = lo + rng.random((40, profiles.shape[1])) * (hi - lo)
     finals, cycles = [], []
+    RK = _rk()
     for y0 in inits:
         res = RK.rk4_with_recall(flow, y0, 0.0, 30.0, 0.05, recall_period=10)
         finals.append(np.asarray(res.y_array)[-1])
@@ -259,6 +264,7 @@ def orbit_radius(target_G, recs):
     lo, hi = X.min(axis=0), X.max(axis=0)
     inits = lo + rng.random((20, X.shape[1])) * (hi - lo)
     finals = []
+    RK = _rk()
     for y0 in inits:
         res = RK.rk4_with_recall(grad, y0, 0.0, 40.0, 0.05, recall_period=10)
         finals.append(np.asarray(res.y_array)[-1])

@@ -21,9 +21,9 @@ import sys
 
 import numpy as np
 
-sys.path.insert(0, r"c:\机器包_20260916\09_新范式\02_代码\rk_recall_da")
+from paths import load_rk
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import rk_recall_compensation as RK
+RK = load_rk()
 import gloss_vocab as GV
 from analyze_center import valence_matrix, entity_matrix, load_clean, cos_matrix
 

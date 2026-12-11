@@ -16,7 +16,8 @@ import json
 import re
 import sys
 
-SRC = r"c:\Users\danie\.trae-cn\attachments\520867b9-59bd-45c7-90a1-835ac668ddfb_53d94864-ea4d-47cd-b152-ea71c6d3dc70_底经.txt"
+from paths import SOURCE
+SRC = str(SOURCE)
 OUT = os.path.join(_BASE, "..", "02_数据", "instance_verification.json")
 
 VAL = {"א": 1, "ב": 2, "ג": 3, "ד": 4, "ה": 5, "ו": 6, "ז": 7, "ח": 8, "ט": 9, "י": 10,
@@ -199,7 +200,7 @@ def main():
     check("1501 = 19×79; 79=耶书亚?", f"19×79 = {19*79}; ישוע={gem('ישוע')}, יהושוע={gem('יהושוע')}",
           f"{19*79}; yeshua={gem('ישוע')}; yehoshua={gem('יהושוע')}",
           "IMPRECISE" if 19 * 79 == 1501 else "FAILED",
-          "79 ≠ ישוע(386)/יהושוע(391+? )；语料称79为'耶书亚的数值缩减'——需定义'缩减'规则（未定义=不可复算）")
+          "79 ≠ ישוע(386)/יהושוע(397)；语料称79为'耶书亚的数值缩减'——需定义'缩减'规则（未定义=不可复算）")
 
     # (g) 477 = 543 - 66?
     ehyeh = gem("אהיה") + gem("אשר") + gem("אהיה")

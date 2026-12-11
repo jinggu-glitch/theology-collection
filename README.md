@@ -54,13 +54,13 @@ Each Hebrew letter carries a numerical value. The sum of a word's letters create
 | ב | 2 | כ | 20 | ר | 200 |
 | ג | 3 | ל | 30 | ש | 300 |
 | ד | 4 | מ | 40 | ת | 400 |
-| ה | 5 | נ | 50 | ך | 500 |
-| ו | 6 | ס | 60 | ם | 600 |
-| ז | 7 | ע | 70 | ן | 700 |
-| ח | 8 | פ | 80 | ף | 800 |
-| ט | 9 | צ | 90 | ץ | 900 |
+| ה | 5 | נ | 50 | ך | 20 |
+| ו | 6 | ס | 60 | ם | 40 |
+| ז | 7 | ע | 70 | ן | 50 |
+| ח | 8 | פ | 80 | ף | 80 |
+| ט | 9 | צ | 90 | ץ | 90 |
 
-> **Note on final forms.** The table above follows the original system's convention (final forms 500–900). The Ezekiel edition in this repository uses the standard values for final forms (ך=20, ם=40, ן=50, ף=80, ץ=90), verified by תַּחְלִיף = 528. See `README_EZEKIEL.md` for the check and the scope of the difference.
+> **Final forms use their standard values**: ך = 20, ם = 40, ן = 50, ף = 80, ץ = 90. The earlier 500–900 convention is retained only where explicitly quoted in historical source material; it is not used in the audit or the Ezekiel data. Check: תַּחְלִיף = 400 + 8 + 30 + 10 + 80 = **528**. See `README_EZEKIEL.md`.
 
 ### Layer 3: Narrative Synthesis
 
@@ -77,7 +77,7 @@ The most startling finding of this system is that **words with opposite meanings
 | Number | Word A | Word B | Meaning |
 |:------:|--------|--------|---------|
 | **358** | נחש (nachash) — **Serpent** | משיח (mashiach) — **Messiah** | The defeated enemy is encoded in the Savior's number. The bronze serpent lifted up on the pole (Numbers 21:9) is the Son of Man lifted up on the cross (John 3:14). |
-| **424** | תהו (tohu) — **Chaos** | משיח (variant) — **Messiah** / **Christ** | The chaos of Genesis 1:2 is covered by the Christ who enters chaos to redeem it. |
+| **424** | תהו+בהו (tohu + bohu) — **Chaos** | משיח בן דוד (mashiach ben David) — **Messiah son of David** | The chaos of Genesis 1:2 is covered by the Christ who enters chaos to redeem it. **424 is not the value of משיח alone, which is 358.** |
 | **350** | עפר (afar) — **Dust** | Jubilee (7×50) — **Release** | The curse of dust (Genesis 3:19) contains within its number the promise of Jubilee — the year of release. |
 | **345** | משה (Moshe) — **Moses** | שילה (Shiloh) — **The One to Whom It Belongs** | Two servants. The first struck the rock and water came out but he could not enter Canaan. The second was struck and living water flowed from Him — and He entered within the veil. |
 | **111** | אלף (elef) — **Thousand** | Narrow Gate (combination) | The millennium (Revelation 20) is the narrow gate (Matthew 7:13-14) extended across time. |
@@ -145,7 +145,7 @@ A.  Creation in dust (Genesis) — 350 (dust, Jubilee buried)
   B.  The Seed promised (Genesis 3:15) — 277
     C.  The Law given (Exodus) — Moses (345)
       D.  The Substitute prefigured (Genesis 22) — 41 (ram)
-        E.  The Cross — 54 (אור, light)
+        E.  The Cross — 207 (אור, light: 1 + 6 + 200)
           F.  The Resurrection — 64 (8²)
         E'.  The Church — 64 (8² in time)
       D'.  The Substitute applied (Romans) — 496 (He bore our griefs)
@@ -188,6 +188,15 @@ The scribe trains his eyes on the letters, his mind on the numbers, and his pen 
 | `README_EZEKIEL.md` | Method, counting rules and framework limits for the English Ezekiel edition |
 | `data/ezekiel_verses.csv` | Verse-level data: G, m14, seat, m7, factors, mod 42/49, cluster |
 | `data/ezekiel_words.csv` | Word-level data: every Hebrew word with G, m14, seat and cluster |
+| `audit/INDEX_EN.md` | English index of the computational audit: six investigation rounds, code/data map, and limitations |
+| `audit/REPORT_EN.md` | Full English audit report with pre-registered criteria, controls, corrections, and rule-adoption verdicts |
+| `audit/requirements.txt` | Python dependencies for reproducing the audit |
+
+## Verification status
+
+The decoding volumes present the system's interpretive claims. The [`audit/`](audit/INDEX_EN.md) directory separately tests those claims with reproducible arithmetic, controls, and pre-registered criteria. It does not modify the source volumes or settle theological truth. Its findings include: simple arithmetic is mostly reproducible; several flagship chains contain word-value errors; the numerical evidence does not establish a unique Christ-centered fixed point; and three undefined modifier rules fail when replaced by standard, generally applicable operations.
+
+The main README has been corrected to use standard final-form values and the verified attribution **424 = משיח בן דוד**, while **משיח = 358**.
 
 ---
 

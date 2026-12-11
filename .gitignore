@@ -13,3 +13,8 @@ desktop.ini
 .idea/
 *.swp
 *.swo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/

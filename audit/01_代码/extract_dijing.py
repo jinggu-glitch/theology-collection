@@ -12,7 +12,8 @@ import re
 import sys
 
 HEB = r"[\u05d0-\u05ea\u05b0-\u05bd\u05be\u05bf\u05c0-\u05c7\u0591-\u05af\u05b1-\u05c7]"
-SRC = r"c:\Users\danie\.trae-cn\attachments\455b0b52-ffdc-46c6-a0c6-3eaad6f22c18_73c6d450-70c2-44b7-b855-29c38b83d35f_底经.txt"
+from paths import SOURCE
+SRC = str(SOURCE)
 OUT = os.path.join(_BASE, "..", "02_数据", "dijing_extract.json")
 
 # standard gematria letter values (final forms = same value; the system excludes

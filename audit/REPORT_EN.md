@@ -31,10 +31,21 @@ Christ is the center in only 1 of 9 measurements. **C3 (algebra robustness): FAI
 
 Not a unique attractor — C1 FAILED. P* lands on David: because the system's modulus is 14 ("the number of David"), seat 0 (David's covenant) is the origin of the grid. Any mod-14 semantic space has a geometry biased toward its origin's occupant. Christ is one seat among fourteen, not the coordinate system itself. To ask "why is Christ the center" one must first answer "why is the modulus 14 and not 386 (Jesus)" — a question with no numerical answer, only a theological one.
 
+### Neural network
+
+- Predicted field center (G = 1..2000): **Torah 0.482 > Blood-sea 0.480 > Christ-factor 0.475**; Jesus/Messiah only 0.143. The Torah-over-Christ margin is 0.007, far below the pre-registered threshold of 0.05 — insufficient to claim a unique center.
+- 611 (Torah) itself → **Israel** (0.132), Jesus/Messiah (0.100); its neighborhood 590–630 → **Moses** (0.564).
+- Latent-space center → Molten iron (a negative entity in the system's own vocabulary).
+- The four pointing-field curves (Jesus / David / Torah / Truth) overlap and oscillate across the whole number line; no G interval lets any entity separate stably.
+
 ### Permutation and hostile encoding (C4/C5)
 
 - Permutation (n = 1000): the real center ("Truth" under variant B) is the 3rd most common null outcome (194/1000); the Christ-as-center rate is **5.2%** — the real gloss assignment produces centers entirely within the shuffled null distribution. C4 FAILED.
 - Hostile encoding (dual glosses inverted): the center moves to **Moses/David**. C5 FAILED.
+
+### Original-text reading
+
+The system's own prose is unambiguous: **"the Law is fulfilled in Christ — not abolished, but lifted into a deeper reality"** (Leviticus, line 5517); **"610 = Torah (611) minus 1 … that '1' is whole-heartedness, and Christ fulfils the Law — He fills the gap of that 1"** (Numbers, line 7650); "the law was given through Moses, grace and truth came through Jesus Christ" (line 7830); "the Law passes its authority to grace" (line 9967).
 
 ### Verdict against the pre-registered criteria
 
@@ -64,7 +75,8 @@ Proven: the Base Scripture gloss network is a semantic system with real structur
 ## Reproduction
 
 ```bash
-cd 09_新范式/04_底经分析
+cd audit  # from the repository root
+python -m pip install -r requirements.txt
 python 01_代码/extract_dijing.py          # data extraction (516 exhibits)
 python 01_代码/analyze_center.py          # center analysis + permutation + hostile encoding
 python 01_代码/dynamics_recall.py         # rk_recall_da dynamics
@@ -128,11 +140,27 @@ Segmented by the seven books (Genesis 568 tokens / Exodus 1702 / Leviticus 3179 
 
 ---
 
+## Supplement 2b: letter-layer resolution upgrade and the "Jesus = Messiah" evidence assessment (`letter_layer.py` / `MESSIAH_IDENTITY_EVIDENCE_EN.md`)
+
+Book stratification exposed a resolution defect in the algebra (20 entity names occupying only 16 points; Babylon = Antichrist = False-Jeremiah). After adding the system's own first layer (the letter pictographic layer, glosses transcribed from the Base Scripture README's pictograph table):
+
+| Configuration | Distinct points |
+|---|---|
+| numeric layer only | 16 / 20 |
+| letter layer only | 19 / 20 |
+| combined space | **20 / 20** |
+
+Key distances (combined space): cos(Jesus, Messiah) = **0.760**; cos(Antichrist, False-Jeremiah) = **0.844** (higher); cos(Antichrist, Babylon) = 0.50 (the trio separated); cos(Jesus, Truth) = 0.00; cos(Jesus, other entities) = 0.11–0.25.
+
+**Conclusion**: 1) the resolution defect is repaired — all collapses dissolve, 20 names at 20 points; 2) Jesus-Messiah is the most theologically related pair of all entity pairs, separated from the rest by a clear gap (0.76 vs ≤ 0.25), recordable as a **supporting observation**; 3) but Antichrist–False-Jeremiah (0.844) is more similar still, so the selective-identity test fails and "collapse" does not constitute numerical proof that "Christ is Messiah"; 4) in the combined space all seven book centers move to "Beginning" and Christ's rank drops to 4th–9th, still failing significance — different layer configurations give different centers (a working case of V9). Full assessment: `MESSIAH_IDENTITY_EVIDENCE_EN.md`.
+
+---
+
 ## Supplement 3: scale-up and evidence test (mega corpus + control experiment)
 
 **Scale-up**: discovered `_theology_publish/data/ezekiel_words.csv` — the system's own structured data for **all 18,731 words of Ezekiel** (each word carrying the system's own computed G, m14, seat, cluster). A 10× larger corpus, plus a Prophets book as a natural **control group**.
 
-**First-round result (apparent evidence)**: the Torah pool's seat-4+8 share (door/resurrection, the system's own Christ-associated seats) 20.15% vs Ezekiel 7.91%, z = 29.8, p < 10⁻¹⁰⁰; every Torah book individually "significant." Discrimination test: Torah mean Christ-rank 3.6 vs control 7.0.
+**First-round result (apparent evidence)**: the Torah pool's seat-4+8 share (door/resurrection, the system's own Christ-associated seats) 20.15% vs Ezekiel 14.95%, ratio **1.35×**, z = 11.0, p < 0.001. Discrimination test: Torah mean Christ-rank 3.6 vs control 7.0 (permutation p = 0.18, not significant).
 
 **Confound control (decisive, and it had to be run)**: the Ezekiel CSV is **biblical raw text**, while 底经.txt is the **system's commentary document** (quotations + analysis) — different baselines. Control: restrict the Torah side to **quoted scripture only** (3,140 tokens).
 
@@ -143,9 +171,9 @@ Segmented by the seven books (Genesis 568 tokens / Exodus 1702 / Leviticus 3179 
 | All Hebrew (quotes + commentary) | 20.15% | 14.95% | z = 11.0, p < 0.001 (confounded) |
 | **quoted scripture only** | **15.00%** | **14.95%** | **z = 0.07, p = 0.94 (no difference)** |
 
-Seat-by-seat comparison (Torah quotes n = 4,059 vs Ezekiel raw n = 18,731): all 14 seats' share ratios fall between 0.79×–1.14×; seats 4+8 combined 14.76% vs 14.95% (Ezekiel slightly higher); both hug the uniform expectation of 14.29%.
+Seat-by-seat comparison (Torah quotes n = 3,140 vs Ezekiel raw n = 18,731): all 14 seats' share ratios fall between 0.79×–1.18×; seats 4+8 combined 15.00% vs 14.95%; both hug the uniform expectation of 14.29%.
 
-**Conclusion**: the apparent "Torah at 2.55× Ezekiel" is a **document-type artifact** — the system's commentary naturally uses Messiah vocabulary (יהוה, משיח etc.), which lands on Christ seats; on a common baseline (quoted scripture vs raw text) the two books' seat distributions are statistically indistinguishable (p = 0.94). **"The Torah's words land on Christ seats more than other books" does not hold in the system's own data.** The commentary shows that the system's *discourse* is Christ-centered (which is the system's thesis), not that the Torah *text's* lexical distribution is.
+**Conclusion**: the apparent "Torah at 1.35× Ezekiel" is a **document-type artifact** — the system's commentary naturally uses Messiah vocabulary (יהוה, משיח etc.), which lands on Christ seats; on a common baseline (quoted scripture vs raw text) the two books' seat distributions are statistically indistinguishable (p = 0.94). **"The Torah's words land on Christ seats more than other books" does not hold in the system's own data.** The commentary shows that the system's *discourse* is Christ-centered (which is the system's thesis), not that the Torah *text's* lexical distribution is.
 
 **Methodological record**: this round produced the investigation's first "apparently significant" result — and the first killed by its own control experiment. The discriminative power came from document-type control, not from the data. This strengthens the credibility of all earlier "undetermined" verdicts: their lack of significance is not an accident of insufficient power, but the absence of signal.
 
@@ -160,7 +188,7 @@ Arithmetic re-check of every reproducible claim in the system's own documents. T
 | Test | Result |
 |---|---|
 | word-chain internal sums (n = 536) | 532/536 (99.3%) |
-| letter-level values = standard gematria | 470 (differences are ordering conventions) |
+| letter-level values = standard gematria | 470 passed; the remainder include ordering differences, omitted letters, and word-value errors |
 | factor claims N = a×b (n = 417) | 388 (93%; failures are mostly truncated expressions, e.g. "358×6+256" read as "358×6") |
 | identity claims "N = W's number" (n = 14) | 4 (see below) |
 

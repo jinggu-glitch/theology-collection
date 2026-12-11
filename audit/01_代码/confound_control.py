@@ -18,7 +18,8 @@ from scipy import stats as st
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from book_stratification import parse_books, BOOKS
 
-SRC = r"c:\Users\danie\.trae-cn\attachments\520867b9-59bd-45c7-90a1-835ac668ddfb_53d94864-ea4d-47cd-b152-ea71c6d3dc70_底经.txt"
+from paths import SOURCE
+SRC = str(SOURCE)
 OUT = os.path.join(_BASE, "..", "02_数据", "confound_control.json")
 TORAH = {"创世记", "出埃及记", "利未记", "民数记", "申命记"}
 NIQ = re.compile(r"[\u0591-\u05af\u05b0-\u05bd\u05bf\u05c0-\u05c5\u05c7]")
@@ -72,7 +73,9 @@ def main():
         print(f"\n=== {tag} ===")
         t_hits = t_n = 0
         rows = {}
-        for b in TORAH:
+        # sorted(): TORAH is a set, whose string iteration order is hash-randomised;
+        # unsorted, the per_book key order would differ between runs.
+        for b in sorted(TORAH):
             h = sum(c for w, c in per[b].items() if gem(w) % 14 in (4, 8))
             n = sum(per[b].values())
             if n:

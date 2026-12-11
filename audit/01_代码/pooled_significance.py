@@ -42,7 +42,10 @@ def main():
     pools = {}
     for tag, bs in (("托拉", TORAH), ("对照", set(corpora) - TORAH)):
         agg = {}
-        for b in bs:
+        # sorted() keeps the aggregate order deterministic: a set of strings iterates
+        # in hash-randomised order, which would otherwise make the seeded bootstrap
+        # resample different rows on each run.
+        for b in sorted(bs):
             for w, c in corpora[b].items():
                 agg[w] = agg.get(w, 0) + c
         Gs = np.array([gem(w) for w in agg])

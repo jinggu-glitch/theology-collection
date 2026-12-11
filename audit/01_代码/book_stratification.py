@@ -19,7 +19,8 @@ import gloss_vocab as GV
 from valence_algebra import meet_valence
 from analyze_center import cos_matrix
 
-SRC = r"c:\Users\danie\.trae-cn\attachments\520867b9-59bd-45c7-90a1-835ac668ddfb_53d94864-ea4d-47cd-b152-ea71c6d3dc70_底经.txt"
+from paths import SOURCE
+SRC = str(SOURCE)
 OUT = os.path.join(_BASE, "..", "02_数据", "book_stratification.json")
 BOOKS = ["创世记", "出埃及记", "利未记", "民数记", "申命记", "约书亚记", "士师记"]
 NIQ = re.compile(r"[\u0591-\u05af\u05b0-\u05bd\u05bf\u05c0-\u05c5\u05c7]")

@@ -12,7 +12,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from instance_verification import gem
 from rule_candidates import milui, digit_root, digit_sum
 
-SRC = r"c:\Users\danie\.trae-cn\attachments\520867b9-59bd-45c7-90a1-835ac668ddfb_53d94864-ea4d-47cd-b152-ea71c6d3dc70_底经.txt"
+from paths import SOURCE
+SRC = str(SOURCE)
 OUT = os.path.join(_BASE, "..", "02_数据", "rule_adoption_run.json")
 
 print("=== 采纳的规则（预先定义，普遍适用）===")
@@ -68,7 +69,9 @@ for n in (167, 43, 79):
 
 # 语料自己给 1839 的另一个分解
 print("\n=== 1839 的语料内自然分解（L12491）===")
-m = re.search(r"全句数值是613的三倍", text)
+m = re.search(r"全句数值是\s*613\s*的三倍", text)
+if m is None:
+    raise ValueError("Expected source sentence about 613 was not found")
 print(f"  语料自述: '全句数值是613的三倍' -> 1839 = 3 × 613 = {3*613}")
 print(f"  613 = 律法诫命总数（248+365）；611+2 = תורה + 房屋")
 print(f"  即 1839 的真实结构在语料里本来就写着——'167'读法是叠加的覆盖层")

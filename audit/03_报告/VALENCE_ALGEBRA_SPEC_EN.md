@@ -49,7 +49,7 @@ When the seat layer and factor layer conflict (e.g. the Double-Five cluster — 
 
     L(π) = max over equivalence classes of the total variation of gloss vectors (translation loss, the exchange-diagram criterion)
 
-Layer-conflict rule: **the projection with the smaller translation loss wins**; the winning margin and both L values are recorded. The seat map (14 classes) is coarser than the factor map, and L(π_seat) ≥ L(π_factor) is measurable — so by default the factor layer wins, but this is a **measured conclusion**, not an axiom; if on some exhibit set the seat layer's loss is smaller, the seat layer wins there.
+Layer-conflict rule: **the projection with the smaller translation loss wins**; the winning margin and both L values are recorded. The seat map (14 classes) and the factor map have different granularity, so both losses must be measured; this specification does not preselect a winning layer. If on some exhibit set the seat layer's loss is smaller, the seat layer wins there.
 
 *Corollary: layer-conflict adjudication is a reproducible measurement, not a matter of taste.*
 

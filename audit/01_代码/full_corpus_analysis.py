@@ -81,8 +81,8 @@ def main():
 
     # attractor: pointing-map iteration on the token-weighted cloud
     print("\n=== 全语料吸引子（rk_recall_da 指向映射迭代）===")
-    sys.path.insert(0, r"c:\机器包_20260916\09_新范式\02_代码\rk_recall_da")
-    import rk_recall_compensation as RK
+    from paths import load_rk
+    RK = load_rk()
     Pn = E / (np.linalg.norm(E, axis=1, keepdims=True) + 1e-12)
     # initial states sampled proportional to token frequency
     p = freqs / freqs.sum()
